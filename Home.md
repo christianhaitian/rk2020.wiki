@@ -4,10 +4,19 @@ Contains info about Retro Arena for the rk2020 unit.
 
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-THeRA 2.4 NTFS custom rom for rk2020.
+# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device
 
-Disclaimer:
-Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY slaminger or his team.  Do not seek assistance from slaminger as he will not and cannot assist you with this image as the rk2020 is not supported and this image has been customized enough that he mostly can not assist you.  Your best bet for support is on the Retro Game Handhelds discord server on the rk2020 channel.
+# Disclaimer:
+# Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY slaminger or his team.  Do not seek assistance from slaminger as he will not and cannot assist you with this image as the rk2020 is not supported and this image has been customized enough that he mostly can not assist you.  Your best bet for support is on the Retro Game Handhelds discord server on the rk2020 channel.
+
+Updates, Changes, and Tweaks to the image include the following:
+-  The roms folder is on a separate NTFS partition for easy management of roms and bios files from a Windows XP or newer computer without needing a separate program.  Just pop the micro SD card into a card reader and look for the drive letter named EASYROMS and start loading and managing your roms and bios files there.
+-  Updated the global hotkey to the start button instead of L2.
+-  Remote access services (SSH and Samba) are disabled by default for security.  They can be enabled by going to **Odroid options** and selecting **Enable Remote Services** from the Emulationstation menu.
+-  Stability tweak for RTL8812/RTL8811 wireless chipsets.  (Disabled USB and wireless chip power saving in the 8812 driver which causes wifi drops on this chip.  From my personal testing and use, SSH sessions are much more stable now.)
+-  (Dreamcast) Flycast xtreme core is available and has it's own menu from named Dreamcast xtreme.  Some games run faster on this core.  The regular Flycast core is available as well as some games don't load on the xtreme core.
+-  (Nintendo 64) Default N64 core is Parallel 64.
+-  Possibly some other tweaks I can't recall.
 
 Instructions for loading:
 #  Instructions
