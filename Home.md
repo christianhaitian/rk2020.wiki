@@ -44,3 +44,10 @@ Updates, Changes, and Tweaks to the image include the following:
    -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
+
+Where you can get this device from:
+
+Slow shipping but cheaper price - https://rkconsole.com/
+Fast shipping but more expensive - https://www.amazon.com/gp/product/B089GXM622/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
+
+Want something with better support, get an OGA instead.  https://www.hardkernel.com/shop/odroid-go-advance/
