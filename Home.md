@@ -18,8 +18,8 @@ Updates, Changes, and Tweaks to the image include the following:
 -  (Nintendo 64) Default N64 core is Parallel 64.
 -  Possibly some other tweaks I can't recall.
 
-Instructions for loading:
-#  Instructions
+# Instructions for loading:
+
 -  Windows users:
    -  Download the image from (https://mega.nz/#!TFBkiAaK!qZGZaBJGEhF1AHObyaEP_k2FQ_gwjXxrb-AfjZy4kNM).        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
