@@ -1,6 +1,4 @@
-Welcome to the rk2020 wiki!
-
-Contains info about Retro Arena for the rk2020 unit.
+Welcome to the Retro Arena rk2020 wiki!
 
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
