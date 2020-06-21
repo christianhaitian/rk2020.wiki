@@ -24,7 +24,7 @@ Updates, Changes, and Tweaks to the image include the following:
 # This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for best experience!
 
 -  Windows users:
-   -  Download the image from (https://mega.nz/#!TFBkiAaK!qZGZaBJGEhF1AHObyaEP_k2FQ_gwjXxrb-AfjZy4kNM).        
+   -  Download the image from (https://mega.nz/file/6NxC0QwY#h2fyVinvPi4KcW_0cObV78AGm2DNoQBLBdCCRIgdYDo).        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
    -  Use a program such as Win32DiskImager (https://sourceforge.net/projects/win32diskimager/) or Etcher (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
@@ -35,7 +35,7 @@ Updates, Changes, and Tweaks to the image include the following:
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
-   -  Download the image from (https://mega.nz/#!TFBkiAaK!qZGZaBJGEhF1AHObyaEP_k2FQ_gwjXxrb-AfjZy4kNM).         
+   -  Download the image from (https://mega.nz/file/6NxC0QwY#h2fyVinvPi4KcW_0cObV78AGm2DNoQBLBdCCRIgdYDo).         
    -  Uncompress the image with 7zip (From terminal, you can install this by doing sudo apt-get install p7zip-full p7zip-rar)   
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
