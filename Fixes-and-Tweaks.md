@@ -1,5 +1,5 @@
 # Charging the rk2020 when off
-- In order to charge the rk2020 while off, the spi has to be updated.  There is an spi update available that can be downloaded via this [rk2020 spi update link](http://yahoo.com).
+- In order to charge the rk2020 while off, the spi has to be updated.  There is an spi update available that can be downloaded via this [rk2020 spi update link](https://mega.nz/file/RwgV0RhT#OvH-4zF_OVKtaxxJ6EN3930RCfvMFQD2TDds2uZhvRs).
 - To update the rk2020, you have to burn the spi update firmware image on a separate blank micro SD card using a media imaging tool such as [win32diskimager](https://sourceforge.net/projects/win32diskimager/), [Etcher](https://www.balena.io/etcher/), or [DD in Linux](https://www.geeksforgeeks.org/dd-command-linux/).  A micro SD card as small as 1GB will work as the firmware image is less than 50MBs in size.  
 - Power off the rk2020, insert the spi imaged micro SD card into the device, power it on, you should see it begin to update the spi on the unit.
 - Once completed, the device will turn off.  You can then remove the spi imaged micro SD card, reinsert your preferred distro disk and enjoy.  
