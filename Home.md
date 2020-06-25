@@ -5,9 +5,9 @@ Welcome to the Retro Arena rk2020 wiki!
 # THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device
 
 # Disclaimer:
-# Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!
+**Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
 
-Updates, Changes, and Tweaks to the image include the following:
+# Updates, Changes, and Tweaks to the image include the following:
 -  The roms folder is on a separate NTFS partition for easy management of roms and bios files from a Windows XP or newer computer without needing a separate program.  Just pop the micro SD card into a card reader and look for the drive letter named EASYROMS and start loading and managing your roms and bios files there.
 -  Auto expansion of the NTFS partition to fill the rest of the micro SD card.  A 16GB micro SD card or larger is highly recommended for best experience.
 -  Updated the global hotkey to the start button instead of L2.
@@ -19,7 +19,7 @@ Updates, Changes, and Tweaks to the image include the following:
 
 # Instructions for loading:
 
-# This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for best experience!
+**This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!**
 
 -  Windows users:
    -  Download the image from (https://mega.nz/file/6NxC0QwY#h2fyVinvPi4KcW_0cObV78AGm2DNoQBLBdCCRIgdYDo).        
