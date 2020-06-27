@@ -18,5 +18,5 @@
 
 # Global Hotkey config file locations:
 
-* TheRA = /usr/local/bin/oga_events.py
-* EmuElec = /storage/.config/emuelec/scripts/oga_events.py
+* TheRA = /usr/local/bin/oga_events.py (Modify f3 = 706 to your preferred key code as listed above)
+* EmuElec = /storage/.config/emuelec/scripts/oga_events.py (Modify f5 = 708 to your preferred key code as listed above)
