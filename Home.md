@@ -9,7 +9,7 @@ This device is a functional replica of the Odroid Go Advance 1.0 with some diffe
 * Tempered glass screen protector instead of plastic
 * Smaller battery (2600 mah instead of 3000 mah in OGA)
 * Added 2 extra shoulder/trigger buttons (L2 and R2)
-* Much less distro OS support due to concerns of how this device was released
+* Much less Operating System support due to concerns of how this device was released
 
 ### Where you can get this device from:
 
