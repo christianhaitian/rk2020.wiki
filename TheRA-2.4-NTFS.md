@@ -1,6 +1,6 @@
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device
+# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2 on 7/11/2020)
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
@@ -14,13 +14,25 @@
 -  (Dreamcast) Flycast xtreme core is available and has it's own menu from named Dreamcast xtreme.  Some games run faster on this core.  The regular Flycast core is available as well as some games don't load on the xtreme core.
 -  (Nintendo 64) Default N64 core is Parallel 64.
 -  Possibly some other tweaks I can't recall.
+## V2 Updates (7/11/2020)
+-  Updated .dtb on fat32 boot partition to improve battery monitoring performance
+-  Added fix for menu refresh issue for Drastic emulator
+-  Defaulted to full size screen for Drastic (Use L2 to swap between upper and lower screens)
+-  Changed Drastic firmware language to English
+-  Changed default frameskip value for Drastic from 4 to 2
+-  Added recompiled PPSSPP emulator with updated controls for RK2020 (Start = Start, Select = Select, R2 = PPSSPP Menu)
+-  Added stability fix for RTL8188 Wireless USB chipsets
+-  Added Pico-8 support.  Just add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to roms/bios/pico-8 folder and add your .png game files to roms/pico-8 then start pico-8 from emulationstation menu.
+-  Increased font size for game selections for EmulationStation
+-  Added Safarikniv's repo for retroarch (32 bit and 64 bit) for core updates and downloads
+-  Some cleanup of gamelists and downloaded images from previous testing.
 
 # Instructions for loading:
 
 **This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!**
 
 -  Windows users:
-   -  Download the image from (https://mega.nz/file/6NxC0QwY#h2fyVinvPi4KcW_0cObV78AGm2DNoQBLBdCCRIgdYDo).        
+   -  Download the image from (https://mega.nz/file/vd5jzSpa#KNfoI3IVVkwLGHklgrsugoNdezzc_Hw0jnJSQa2skPg) (**Link updated to V2 image**).        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
    -  Use a program such as Win32DiskImager (https://sourceforge.net/projects/win32diskimager/) or Etcher (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
@@ -31,7 +43,7 @@
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
-   -  Download the image from (https://mega.nz/file/6NxC0QwY#h2fyVinvPi4KcW_0cObV78AGm2DNoQBLBdCCRIgdYDo).         
+   -  Download the image from (https://mega.nz/file/vd5jzSpa#KNfoI3IVVkwLGHklgrsugoNdezzc_Hw0jnJSQa2skPg) (**Link updated to V2 image**).         
    -  Uncompress the image with 7zip (From terminal, you can install this by doing sudo apt-get install p7zip-full p7zip-rar)   
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
