@@ -10,8 +10,9 @@
 
 For Drastic (NDS emulator)
 
-- L2: screen swap
-- R2: pointer click
+- L2: screen swap between upper and lower DS screens
+- R2: stylus tap
+- Joystick: Move the stylus 
 - Select: Drastic menu
 
 To exit the emulator, do so through the Drastic menu.
