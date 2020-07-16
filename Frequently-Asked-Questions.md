@@ -5,7 +5,7 @@
 3. [What are the global event keys and emulator event keys in TheRA 2.4 NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-are-the-global-event-keys-and-emulator-event-keys-in-thera-24-ntfs)
 4. [I can't seem to insert coins in some MAME games.  How do I fix this?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-i-cant-seem-to-insert-coins-in-some-mame-and-cps-games--how-do-i-fix-this)
 5. [What is a SPI and how do I update it?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it)
-6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions/_edit#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
+6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 
 ## Q. How do I SSH into TheRA 2.4 NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
