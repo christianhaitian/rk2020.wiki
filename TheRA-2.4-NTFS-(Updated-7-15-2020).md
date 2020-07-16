@@ -49,6 +49,7 @@
    -  Download the image from (https://mega.nz/file/vJpAkYBR#yM2LRr2_iC7C6UX70VKpvmNxamCZqjuE4UPnb8ptIYY) (**Link updated to V2.1 image**).         
    -  Uncompress the image with 7zip (From terminal, you can install this by doing sudo apt-get install p7zip-full p7zip-rar)   
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
+       - If you're using some other flavor of Ubuntu like Xubuntu that doesn't have Disks installed by default, you can install the disks app by typing sudo apt install gnome-disks from terminal.
    -  Insert into rk2020 and power on the device.
    -  Device will reboot twice as it expands the NTFS partition to fill the rest of the micro SD card.
    -  Device is ready once the Emulationstation menu is displayed.
