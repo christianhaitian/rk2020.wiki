@@ -1,6 +1,6 @@
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2 on 7/11/2020)
+# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2 on 7/15/2020)
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
@@ -26,13 +26,16 @@
 -  Increased font size for game selections for EmulationStation
 -  Added Safarikniv's repo for retroarch (32 bit and 64 bit) for core updates and downloads
 -  Some cleanup of gamelists and downloaded images from previous testing.
+## V2.1 Update (7/15/2020)
+-  Fixed PPSSPP controls
+-  Added new logo.bmp file to the boot fat32 partition.  No more Hard Kernel logo on boot.  You can change this to your own by following guidelines available [here](https://wiki.odroid.com/odroid_go_advance/application_note/bootlogo)
 
 # Instructions for loading:
 
 **This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!**
 
 -  Windows users:
-   -  Download the image from (https://mega.nz/file/vd5jzSpa#KNfoI3IVVkwLGHklgrsugoNdezzc_Hw0jnJSQa2skPg) (**Link updated to V2 image**).        
+   -  Download the image from (https://mega.nz/file/vJpAkYBR#yM2LRr2_iC7C6UX70VKpvmNxamCZqjuE4UPnb8ptIYY) (**Link updated to V2.1 image**).        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
    -  Use a program such as Win32DiskImager (https://sourceforge.net/projects/win32diskimager/) or Etcher (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
@@ -43,7 +46,7 @@
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
-   -  Download the image from (https://mega.nz/file/vd5jzSpa#KNfoI3IVVkwLGHklgrsugoNdezzc_Hw0jnJSQa2skPg) (**Link updated to V2 image**).         
+   -  Download the image from (https://mega.nz/file/vJpAkYBR#yM2LRr2_iC7C6UX70VKpvmNxamCZqjuE4UPnb8ptIYY) (**Link updated to V2.1 image**).         
    -  Uncompress the image with 7zip (From terminal, you can install this by doing sudo apt-get install p7zip-full p7zip-rar)   
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
