@@ -5,7 +5,7 @@
 3. [What are the global event keys and emulator event keys in TheRA 2.4 NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-are-the-global-event-keys-and-emulator-event-keys-in-thera-24-ntfs)
 4. [I can't seem to insert coins in some MAME games.  How do I fix this?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-i-cant-seem-to-insert-coins-in-some-mame-and-cps-games--how-do-i-fix-this)
 5. [What is a SPI and how do I update it?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it)
-
+6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions/_edit#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 
 ## Q. How do I SSH into TheRA 2.4 NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
@@ -60,3 +60,6 @@ To exit the emulator, do so through the PPSSPP menu.
 4. Once completed, the device will turn off.  You can then remove the spi imaged micro SD card, reinsert your preferred distro disk and enjoy. 
    - Note that it seems that a valid micro sd card with a working distro has to be inserted into the device for it to be able to charge in off state.
    - Some users may experience issues with being able to flash the spi (spi flash probe fail), this is caused by a faulty reset [switch](https://github.com/christianhaitian/rk2020/blob/master/rk2020_reset_button_installed.PNG?raw=true).  If you remove the back of the device, you can just clip ([small side cutters](https://www.amazon.com/Electrical-Cutting-Internal-Cutters-Running/dp/B071R2M513/ref=sr_1_3?dchild=1&keywords=flush+cutting+side+cutter&qid=1592831915&s=power-hand-tools&sr=1-3) are helpful here) the posts of the reset switch and [remove it](https://github.com/christianhaitian/rk2020/blob/master/rk2020_reset_button_uninstalled.PNG?raw=true).  Make sure none of the posts are touching each other or anything else metallic.  Close it up, then attempt to flash it again.  
+
+## Q. Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?
+### A. As of the writing of this entry (7/16/2020), it can not be removed.  It unfortunately a "feature" of the emulator for the time being.
