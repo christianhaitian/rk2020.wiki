@@ -22,7 +22,7 @@
 -  Changed default frameskip value for Drastic from 4 to 2
 -  Added recompiled PPSSPP emulator with updated controls for RK2020 (Start = Start, Select = Select, R2 = PPSSPP Menu)
 -  Added stability fix for RTL8188 Wireless USB chipsets
--  Added Pico-8 support.  Just add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to roms/bios/pico-8 folder and add your .png game files to roms/pico-8 then start pico-8 from emulationstation menu.
+-  Added Pico-8 support.  Just add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /bios/pico-8 folder and add your .png game files to /pico-8 then start pico-8 from emulationstation menu.
 -  Increased font size for game selections for EmulationStation
 -  Added Safarikniv's repo for retroarch (32 bit and 64 bit) for core updates and downloads
 -  Some cleanup of gamelists and downloaded images from previous testing.
