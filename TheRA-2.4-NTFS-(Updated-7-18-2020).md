@@ -72,4 +72,4 @@ Gdrive - https://drive.google.com/file/d/1TJMYdKJOqpcwnubk1QALFvwAp0apNpKu/view?
 
 OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXhuU9fHaEE7nf6S?e=wMlKF1
 
-TransferXL - https://transferxl.com/00BfHqhDZ523t
+TransferXL - https://transferxl.com/00BfHqhDZ523t (Good until 7/25/20)
