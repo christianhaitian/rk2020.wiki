@@ -28,7 +28,7 @@
 -  Added Safarikniv's repo for retroarch (32 bit and 64 bit) for core updates and downloads
 -  Some cleanup of gamelists and downloaded images from previous testing.
 ## V2.1 Update (7/15/2020)
--  Fixed PPSSPP controls (
+-  Fixed PPSSPP controls 
 -  Added new logo.bmp file to the boot fat32 partition.  No more Hard Kernel logo on boot.  You can change this to your own by following guidelines available [here](https://wiki.odroid.com/odroid_go_advance/application_note/bootlogo)
 ## V2.2 Update (7/18/2020)
 -  Fixed some NTFS performance/stability issues
