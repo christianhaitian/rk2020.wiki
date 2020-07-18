@@ -28,17 +28,24 @@
 -  Added Safarikniv's repo for retroarch (32 bit and 64 bit) for core updates and downloads
 -  Some cleanup of gamelists and downloaded images from previous testing.
 ## V2.1 Update (7/15/2020)
--  Fixed PPSSPP controls
+-  Fixed PPSSPP controls (
 -  Added new logo.bmp file to the boot fat32 partition.  No more Hard Kernel logo on boot.  You can change this to your own by following guidelines available [here](https://wiki.odroid.com/odroid_go_advance/application_note/bootlogo)
+## V2.2 Update (7/18/2020)
+-  Fixed some NTFS performance/stability issues
+-  Added performance mode to Sega Mega Drive/Genesis/CD/32X emulation
+-  Added support for Quake.  Just add your own pak0.pak and pak1.pak files into the roms/quake folder.
+-  Added more mirrors for available downloads.  Hope it helps!
+-  Updated logo.bmp file to a nicer one.  (Thanks to Tiduscrying)
 
 # Instructions for loading:
 
 **This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!**
 
 -  Windows users:
-   -  Download the image from () (**Removed link due to performance concerns with 2.1.  New version coming soon**).        
+   -  Download the image from from one of the links at bottom of this page.        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
-   -  Use a program such as Win32DiskImager (https://sourceforge.net/projects/win32diskimager/) or Etcher (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
+   -  Use a program such as Win32DiskImager (Recommended) (https://sourceforge.net/projects/win32diskimager/) or Etcher (May be problematic) (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
+        - Be aware that I had a strange issue using Etcher for this image.  It seems once the image is burnt with Etcher, the NTFS EASYROMs partition doesn't automatically come up in My Computer on Windows.  When using Win32DiskImager, the partition automatically shows up without issue.
    -  Insert into rk2020 and power on the device.
    -  Device will reboot twice as it expands the NTFS partition to fill the rest of the micro SD card.
    -  Device is ready once the Emulationstation menu is displayed.
@@ -47,7 +54,7 @@
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
-   -  Download the image from () (**Removed link due to performance concerns with 2.1.  New version coming soon**).         
+   -  Download the image from from one of the links at bottom of this page.         
    -  Uncompress the image with 7zip (From terminal, you can install this by doing sudo apt-get install p7zip-full p7zip-rar)   
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
        - If you're using some other flavor of Ubuntu like Xubuntu that doesn't have Disks installed by default, you can install the disks app by typing sudo apt install gnome-disks from terminal.
@@ -57,3 +64,8 @@
    -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
+
+### Download Links
+Mega - 
+Gdrive - 
+OneDrive - 
