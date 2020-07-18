@@ -36,7 +36,7 @@
 **This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!**
 
 -  Windows users:
-   -  Download the image from (https://mega.nz/file/vJpAkYBR#yM2LRr2_iC7C6UX70VKpvmNxamCZqjuE4UPnb8ptIYY) (**Link updated to V2.1 image**).        
+   -  Download the image from () (**Removed link due to performance concerns with 2.1.  New version coming soon**).        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
    -  Use a program such as Win32DiskImager (https://sourceforge.net/projects/win32diskimager/) or Etcher (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
    -  Insert into rk2020 and power on the device.
@@ -47,7 +47,7 @@
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
-   -  Download the image from (https://mega.nz/file/vJpAkYBR#yM2LRr2_iC7C6UX70VKpvmNxamCZqjuE4UPnb8ptIYY) (**Link updated to V2.1 image**).         
+   -  Download the image from () (**Removed link due to performance concerns with 2.1.  New version coming soon**).         
    -  Uncompress the image with 7zip (From terminal, you can install this by doing sudo apt-get install p7zip-full p7zip-rar)   
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
        - If you're using some other flavor of Ubuntu like Xubuntu that doesn't have Disks installed by default, you can install the disks app by typing sudo apt install gnome-disks from terminal.
