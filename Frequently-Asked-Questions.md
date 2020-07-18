@@ -23,7 +23,7 @@
   - The SD card reader on the RK2020 may be bad.  At which point, you would need to repair, replace, or return the unit.
 
 ## Q. What are the global event keys and emulator event keys in TheRA 2.4 NTFS?
-### A. For the global system events and default retroarch hotkeys see [this image](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true).  
+### A. For the global system events and default retroarch hotkeys ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)  
 
 For Drastic (NDS emulator)
 
