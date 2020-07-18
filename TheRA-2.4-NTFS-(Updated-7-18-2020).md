@@ -66,6 +66,6 @@
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 ### Download Links
-Mega - Coming Soon
-Gdrive - Coming Soon
-OneDrive - Coming Soon
+Mega - https://mega.nz/file/TMYX3YLb#Ts3J83qZfrpwP5npQ8c06e3ov-QHRWXY_8jAWQDV3Gg
+Gdrive - https://drive.google.com/file/d/1TJMYdKJOqpcwnubk1QALFvwAp0apNpKu/view?usp=sharing
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXhuU9fHaEE7nf6S?e=wMlKF1
