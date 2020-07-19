@@ -19,7 +19,7 @@ Fast shipping but more expensive - https://www.amazon.com/gp/product/B089GXM622/
 
 ### Where you can get some support:
 
-Join the Retro Game Handhelds Discord: https://discord.gg/wurh4WM and head to the #rk2020 channel
+Join the Retro Game Handhelds Discord: https://discord.gg/wurh4WM and head to the [#rk2020](https://discord.com/channels/529983248114122762/713371047847526472) channel
 
 Refer to the page links on the right for some useful information that may improve your experience with this device.
 
