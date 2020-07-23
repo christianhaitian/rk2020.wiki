@@ -63,7 +63,7 @@ To exit the emulator, do so through the PPSSPP menu.
    - Some users may experience issues with being able to flash the spi (spi flash probe fail), this is caused by a faulty reset [switch](https://github.com/christianhaitian/rk2020/blob/master/rk2020_reset_button_installed.PNG?raw=true).  If you remove the back of the device, you can just clip ([small side cutters](https://www.amazon.com/Electrical-Cutting-Internal-Cutters-Running/dp/B071R2M513/ref=sr_1_3?dchild=1&keywords=flush+cutting+side+cutter&qid=1592831915&s=power-hand-tools&sr=1-3) are helpful here) the posts of the reset switch and [remove it](https://github.com/christianhaitian/rk2020/blob/master/rk2020_reset_button_uninstalled.PNG?raw=true).  Make sure none of the posts are touching each other or anything else metallic.  Close it up, then attempt to flash it again.  
 
 ## Q. Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?
-### A. As of the writing of this entry (7/16/2020), it can not be removed.  It unfortunately a "feature" of the emulator for the time being.
+### A. As of the writing of this entry (7/16/2020), it can not be removed.  It’s unfortunately a "feature" of the emulator for the time being.
 
 ## Q. How can I check if I've got a fake RK2020 unit or not?
 ### A. You can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
