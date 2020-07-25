@@ -44,7 +44,7 @@
 -  Windows users:
    -  Download the image from from one of the links at bottom of this page.        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
-   -  Use a program such as Win32DiskImager (Recommended) (https://sourceforge.net/projects/win32diskimager/) or Etcher (May be problematic) (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
+   -  Use a program such as USB Image Tool by Alexander Beug (https://www.alexpage.de/usb-image-tool/download/) (Recommended), Win32DiskImager (Works Fine) (https://sourceforge.net/projects/win32diskimager/) or Etcher (May be problematic) (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
         - Be aware that I had a strange issue using Etcher for this image.  It seems once the image is burnt with Etcher, the NTFS EASYROMs partition doesn't automatically come up in My Computer on Windows.  When using Win32DiskImager, the partition automatically shows up without issue.
    -  Insert into rk2020 and power on the device.
    -  Device will reboot twice as it expands the NTFS partition to fill the rest of the micro SD card.
