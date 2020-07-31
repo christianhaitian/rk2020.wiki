@@ -69,4 +69,4 @@ To exit the emulator, do so through the PPSSPP menu.
 ### A. You can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
 For memory, you can check memory amount via top command.
 You want to see this amount total ![](https://github.com/christianhaitian/rk2020/blob/master/valid_mem.png?raw=true) 
-This is based on TheRA.
+This is based on using the TheRA distro.
