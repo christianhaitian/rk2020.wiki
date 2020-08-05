@@ -7,6 +7,7 @@
 5. [What is a SPI and how do I update it?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it)
 6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 7. [How can I check if I've got a fake RK2020 unit or not?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-check-if-ive-got-a-fake-rk2020-unit-or-not)
+8. [My unit doesn't seem to boot from the SD card anymore.  What could be the issue?]
 
 ## Q. How do I SSH into TheRA 2.4 NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
@@ -70,3 +71,11 @@ To exit the emulator, do so through the PPSSPP menu.
 For memory, you can check memory amount via top command.
 You want to see this amount total ![](https://github.com/christianhaitian/rk2020/blob/master/valid_mem.png?raw=true) 
 This is based on using the TheRA distro.
+
+## Q. My unit doesn't seem to boot from the SD card anymore.  What could be the issue?
+### A. It could be one of the following issues:
+
+   * It could be either your SD card is corrupted, failing, or has failed.  It is recommended that you use a good name brand SD card such as Sandisk, Samsung, or PNY.  For a dependable list of good name brand cards, please check this [link](https://www.techradar.com/news/best-sd-and-microsd-memory-cards).  Make sure to buy your SD cards from a trusted retail source.  In the United States of America, Wal-Mart, Best Buy, and Target are good sources.  Online, SD cards shipped and sold by Amazon are best.  Example of such is in this [link](https://www.amazon.com/Samsung-Electronics-microSDXC-Adapter-MB-ME256HA/dp/B08879MG33/ref=sr_1_1?dchild=1&keywords=evo%2Bselect&qid=1596658478&sr=8-1&th=1)
+   * It could be that you're unit's battery is low on charge and you need to charge it.  Make sure you let it completely charge.  
+   * It could be that the unit's battery is bad.  The included stock battery is of low quality and doesn't maintain battery life consistently among sold units.  
+   * It could be that your unit has suffered a component failure failure.  At this point, you'll need to contact rkconsole.com for the original seller you purchased the unit from for further assistance for a replacement or refund if available.
