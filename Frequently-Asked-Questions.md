@@ -7,7 +7,7 @@
 5. [What is a SPI and how do I update it?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it)
 6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 7. [How can I check if I've got a fake RK2020 unit or not?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-check-if-ive-got-a-fake-rk2020-unit-or-not)
-8. [My unit doesn't seem to boot from the SD card anymore.  What could be the issue?]
+8. [My unit doesn't seem to boot from the SD card anymore.  What could be the issue?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-my-unit-doesnt-seem-to-boot-from-the-sd-card-anymore--what-could-be-the-issue)
 
 ## Q. How do I SSH into TheRA 2.4 NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
