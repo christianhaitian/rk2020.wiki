@@ -67,7 +67,8 @@ To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA 2.4 NT
 ### A. As of the writing of this entry (7/16/2020), it can not be removed.  It’s unfortunately a "feature" of the emulator for the time being.
 
 ## Q. How can I check if I've got a fake RK2020 unit or not?
-### A. If you're using TheRA 2.4 NTFS v2.3 or newer, you can use the RK2020 Genuine Check tool in the Emulationstation options menu.  To manually check this, you can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
+### A. If you're using TheRA 2.4 NTFS v2.3 or newer, you can use the RK2020 Genuine Check tool in the Emulationstation options menu.  
+To manually check this, you can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
 For memory, you can check memory amount via top command.
 You want to see this amount total ![](https://github.com/christianhaitian/rk2020/blob/master/valid_mem.png?raw=true) 
 This is based on using the TheRA distro.
