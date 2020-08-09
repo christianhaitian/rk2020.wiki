@@ -1,6 +1,6 @@
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2.2 on 7/18/2020)
+# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2.3 on 8/9/2020)
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
@@ -23,7 +23,7 @@
 -  Changed default frameskip value for Drastic from 4 to 2
 -  Added recompiled PPSSPP emulator with updated controls for RK2020 (Start = Start, Select = Select, R2 = PPSSPP Menu)
 -  Added stability fix for RTL8188 Wireless USB chipsets
--  Added Pico-8 support.  Just add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /bios/pico-8 folder and add your .png game files to /pico-8 then start pico-8 from emulationstation menu.
+-  Added Pico-8 support.  Just add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /roms/bios/pico-8 folder and add your .png game files to ~~/roms/pico-8 then start pico-8 from emulationstation menu.~~  See V2.3 updates for new location
 -  Increased font size for game selections for EmulationStation
 -  Added Safarikniv's repo for retroarch (32 bit and 64 bit) for core updates and downloads
 -  Some cleanup of gamelists and downloaded images from previous testing.
@@ -33,11 +33,36 @@
 ## V2.2 Update (7/18/2020)
 -  Fixed some NTFS performance/stability issues
 -  Added performance mode to Sega Mega Drive/Genesis/CD/32X emulation
--  Added support for Quake.  Just add your own pak0.pak and pak1.pak files into the roms/quake folder.
+-  Added support for Quake.  ~~Just add your own pak0.pak and pak1.pak files into the roms/quake folder.~~ See V2.3 updates for new location
 -  Added more mirrors for available downloads.  Hope it helps!
 -  Updated logo.bmp file to a nicer one.  (Thanks to Tiduscrying)
+## V2.3 Update (8/9/2020)
+- Boot image changes after each boot
+  - Just load your graphical images into /boot/BMPs folder and they will eventually be shown in one of the boots.  The process is random so it may take awhile for particular images to be shown at boot depending on the number of images are loaded in the directory.  Images must be formated to the standard shown in this link: https://wiki.odroid.com/odroid_go_advance/application_note/bootlogo
+- Emulationstation Odroid name removal from top status bar and options menu
+- Added ability to scroll through rom lists using L1 for page up and R1 for page down in Emulationstation
+- Slightly better performing PPSSPPSDL executable
+- Updated PPSSPPSDL to allow exiting by hitting select and start buttons together
+- Updates for base OS
+- Updated retroarch 32 bit and 64 bit executables to version 1.8.9
+- Atomiswave now boots using the flycast libretro emulator core
+- Setup samba shares to be secured with odroid login
+- Moved Quake and Pico-8 into /roms/ports folder and ports menu for menu consolidation purposes
+  - Add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /roms/bios/pico-8 folder and add your .png game files to /roms/ports/pico-8 folder then start pico-8 from Ports in emulationstation menu
+  - Add add your own pak0.pak and pak1.pak files into the roms/ports/quake folder
+- Set default screensaver mode to black screen
+- Added Fix NTFS Partition tool to the Emulationstation options menu in case of suspected mild corruption of the NTFS partition
+  -  The need to use this tool should be rare if ever needed unless there's been multiple unexpected shutdowns or a bad SD card.  Some signs to watch for are missing roms and slow loading of rom lists
+- Added RK2020 Genuine Check tool to the Emulationstation options menu
+  - There are many fakes of the RK2020 being sold on Amazon and other online retailers.  Use this tool to check if your unit is most likely genuine based on the SOC and RAM amount.
+- Added Super Retro OGA emulationstation theme (Thanks to Tiduscrying)
+- Added Freeplay emulationstation theme (Thanks to rxbrad)
+- Hostname has been changed from goadvance to rk2020
+- Added messaging for the NTFS partition expansion process
 
 # Instructions for loading:
+
+**DO NOT MANUALLY EXPAND THE EASYROM NTFS PARTITION AS THIS WILL BE DONE AT FIRST BOOT OF THIS IMAGE.  Manually expanding the NTFS partition prior to the first boot of this distro will cause the distro to hang and not complete the boot up process.  If the partition expansion fails for some reason, you can use tools such as Gparted for linux or Minitool Partition Wizard for Windows to expand the NTFS partition.**
 
 **This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!  Do not use low quality or no name brand SD cards.  Those will most likely fail quickly, cause inconsistent emulation performance, or booting up.**  
 
@@ -48,7 +73,7 @@
 -  Windows users:
    -  Download the image from from one of the links at bottom of this page.        
    -  Uncompress the image with 7zip (Can be downloaded from https://www.7-zip.org/download.html)
-   -  Use a program such as USB Image Tool by Alexander Beug (https://www.alexpage.de/usb-image-tool/download/) (Recommended), Win32DiskImager (Works Fine) (https://sourceforge.net/projects/win32diskimager/) or Etcher (May be problematic) (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
+   -  Use a program such as USB Image Tool by Alexander Beug (https://www.alexpage.de/usb-image-tool/download/) (Recommended), Win32DiskImager (Works Fine) (https://sourceforge.net/projects/win32diskimager/) or ~~Etcher~~ (May be problematic) (https://www.balena.io/etcher/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
         - Be aware that I had a strange issue using Etcher for this image.  It seems once the image is burnt with Etcher, the NTFS EASYROMs partition doesn't automatically come up in My Computer on Windows.  When using Win32DiskImager, the partition automatically shows up without issue.
    -  Insert into rk2020 and power on the device.
    -  Device will reboot twice as it expands the NTFS partition to fill the rest of the micro SD card.
@@ -69,9 +94,25 @@
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
+### ATTENTION CURRENT TheRA 2.4 NTFS v2.2 USERS ###
+You can update your existing distro to v2.3 without having to re-image your SD card.  You're on TheRA 2.4 NTFS v2.2 if you downloaded the distro on 7/18/2020 or later prior to 8/9/2020.  From your rk2020 with TheRA NTFS v2.2 distro loaded and connected to your network.  Use your preferred SSH client (EX. putty) and login to your unit (odroid/odroid).  Copy the following command, press enter and follow the instructions as shown on the screen.  Internet connection is required throughout the update process.
+
+`wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update1/TheraUpdate1.sh -O TheraUpdate1.sh && sudo chmod 777 TheraUpdate1.sh && sudo ./TheraUpdate1.sh`
+
 ### Download Links
-Mega - https://mega.nz/file/TMYX3YLb#Ts3J83qZfrpwP5npQ8c06e3ov-QHRWXY_8jAWQDV3Gg
+Mega - https://mega.nz/file/yBpFibKY#TXkT3MSKIJf0K5kRk0s9LK7dnFBP7WLH74JCfOftO7w
 
-Gdrive - https://drive.google.com/file/d/1TJMYdKJOqpcwnubk1QALFvwAp0apNpKu/view?usp=sharing
+Gdrive - https://drive.google.com/file/d/1quDVo1sIcGUddRz3vGnrD7FX4FsVmH1z/view?usp=sharing
 
-OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXhuU9fHaEE7nf6S?e=wMlKF1
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXrn-4KUbuHdgepn?e=rPIHjZ
+
+### Credits and Thanks
+Slaminger for the TheRA OS
+RadioMan for testing and feedback
+IggyV for testing and feedback
+Tiduscrying for theme, testing and feedback
+plex for testing and feedback
+
+I may have missed others and will update this area as I become aware.
+
+For questions, comments and feedback related to this distro or the RK2020 in general, find us on Discord using this [link](https://discord.com/channels/529983248114122762/713371047847526472)
