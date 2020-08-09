@@ -102,9 +102,9 @@ You can update your existing distro to v2.3 without having to re-image your SD c
 ### Download Links
 Mega - https://mega.nz/file/fUAj3KaC#vtM4ez_lZ0jR7JKQ3Cv0w3FaPtYV3ovOFtRW2zckkSk
 
-Gdrive - 
+Gdrive - https://drive.google.com/file/d/1IVSD1cdI4_jtZYdNNryCNHHh5h9-aAod/view?usp=sharing
 
-OneDrive - 
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXvimxJCbTbZfYl_?e=vg43FW
 
 ### Credits and Thanks
 Slaminger for the TheRA OS
