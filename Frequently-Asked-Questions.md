@@ -56,7 +56,7 @@ To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA 2.4 NT
 ## Q. What is a SPI and how do I update it?
 ### A. In simplest terms, it functions like a bios of the unit.  As of 7/16/2020, the only update available is one that allows the unit to be charged while off.  To update the SPI, follow the instructions below:
 1. Downloaded this [rk2020 spi update](https://mega.nz/file/RwgV0RhT#OvH-4zF_OVKtaxxJ6EN3930RCfvMFQD2TDds2uZhvRs) ([Alternative link in case the mega link stops working unexpectedly](https://github.com/christianhaitian/rk2020/raw/master/uboot%20for%20%20rk2020%20beta-2020-06-10.zip))
-2. Unzip and burn the spi update firmware image on a separate blank micro SD card using a media imaging tool such as [win32diskimager](https://sourceforge.net/projects/win32diskimager/), [Etcher](https://www.balena.io/etcher/), or [DD in Linux](https://www.geeksforgeeks.org/dd-command-linux/).
+2. Unzip (Only if you downloaded it from the alternative link.  The regular mega link is not zipped.) and burn the spi update firmware image on a separate blank micro SD card using a media imaging tool such as [win32diskimager](https://sourceforge.net/projects/win32diskimager/), [Etcher](https://www.balena.io/etcher/), or [DD in Linux](https://www.geeksforgeeks.org/dd-command-linux/).
    - A micro SD card as small as 1GB will work as the firmware image is less than 50MBs in size.
 3. Power off the rk2020, insert the spi imaged micro SD card into the device, power it on, you should see it begin to update the spi on the unit.
 4. Once completed, the device will turn off.  You can then remove the spi imaged micro SD card, reinsert your preferred distro disk and enjoy. 
