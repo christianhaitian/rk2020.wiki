@@ -40,7 +40,7 @@ For PPSSPP (PSP emulator)
 
 - R2: PPSSPP Menu
 
-To exit the emulator, do so through the PPSSPP menu.
+To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA 2.4 NTFS v2.3, you can also hit Select and Start together to exit the emulator as well.
 
 ## Q. I can't seem to insert coins in some MAME and CPS games.  How do I fix this?
 ### A. For some reason, select for credit doesn’t work for some games in MAME and CPS.  If you change the coin button to something else like R2 or L2, it works.  Below are the instructions you can follow to do this:
@@ -67,7 +67,7 @@ To exit the emulator, do so through the PPSSPP menu.
 ### A. As of the writing of this entry (7/16/2020), it can not be removed.  It’s unfortunately a "feature" of the emulator for the time being.
 
 ## Q. How can I check if I've got a fake RK2020 unit or not?
-### A. You can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
+### A. If you're using TheRA 2.4 NTFS v2.3 or newer, you can use the RK2020 Genuine Check tool in the Emulationstation options menu.  To manually check this, you can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
 For memory, you can check memory amount via top command.
 You want to see this amount total ![](https://github.com/christianhaitian/rk2020/blob/master/valid_mem.png?raw=true) 
 This is based on using the TheRA distro.
