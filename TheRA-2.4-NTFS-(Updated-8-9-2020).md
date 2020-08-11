@@ -100,19 +100,17 @@ You can update your existing distro to v2.3 without having to re-image your SD c
 `wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update1/TheraUpdate1.sh -O TheraUpdate1.sh && sudo chmod 777 TheraUpdate1.sh && sudo ./TheraUpdate1.sh`
 
 ### Download Links
-Mega - https://mega.nz/file/fUAj3KaC#vtM4ez_lZ0jR7JKQ3Cv0w3FaPtYV3ovOFtRW2zckkSk
-
-Gdrive - https://drive.google.com/file/d/1IVSD1cdI4_jtZYdNNryCNHHh5h9-aAod/view?usp=sharing
-
+Mega - https://mega.nz/file/fUAj3KaC#vtM4ez_lZ0jR7JKQ3Cv0w3FaPtYV3ovOFtRW2zckkSk \
+Gdrive - https://drive.google.com/file/d/1IVSD1cdI4_jtZYdNNryCNHHh5h9-aAod/view?usp=sharing \
 OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXvimxJCbTbZfYl_?e=vg43FW
 
 ### Credits and Thanks
-Slaminger for the TheRA OS
-RadioMan for testing and feedback
-IggyV for testing and feedback
-Tiduscrying for theme, testing and feedback
-plex for testing and feedback
-WadaKatsu for testing and feedback
+Slaminger for the TheRA OS\
+RadioMan for testing and feedback\
+IggyV for testing and feedback\
+Tiduscrying for theme, testing and feedback\
+plex for testing and feedback\
+WadaKatsu for testing and feedback\
 Rex for testing and feedback
 
 I may have missed others and will update this area as I become aware.
