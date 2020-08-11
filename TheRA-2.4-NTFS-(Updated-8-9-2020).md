@@ -105,7 +105,7 @@ Gdrive - https://drive.google.com/file/d/1IVSD1cdI4_jtZYdNNryCNHHh5h9-aAod/view?
 OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXvimxJCbTbZfYl_?e=vg43FW
 
 ### Credits and Thanks
-Slaminger for the TheRA OS\
+Slaminger for the TheRA OS (Do not ask him for support as he is not available to support this mod for the rk2020.) \
 RadioMan for testing and feedback\
 IggyV for testing and feedback\
 Tiduscrying for theme, testing and feedback\
