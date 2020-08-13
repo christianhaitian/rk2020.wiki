@@ -3,7 +3,7 @@
 
 # The unit is slow to charge
 - As of 8/11/20, rkconsole is still working on a spi update that will hopefully address this issue for older rk2020 units.  This has supposedly been addressed in the new console revisions.  To determine if you have a new revision, the new revisions no longer has a reset button at the bottom of the unit located near the speaker hole.
-- If you're comfortable with soldering, there is a mod that can be done to the unit that involves installing a 2A charging module [Amazon link](https://www.amazon.com/gp/product/B0836J8LR4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1).  Below is an image to the appropriate soldering points for this.  Here's a [video link](https://www.youtube.com/watch?v=jLCZh3cRG4Q) of the process being completed. \
+- If you're comfortable with soldering, there is a mod that can be done to the unit that involves installing a 2A charging module [Amazon link](https://www.amazon.com/gp/product/B0836J8LR4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1).  Below is an image of the appropriate soldering points for this.  Here's a [video link](https://www.youtube.com/watch?v=jLCZh3cRG4Q) of the process being completed. \
 ![Charging Mod pic](https://github.com/christianhaitian/rk2020/raw/master/Charging_Mod.jpeg)
 
 # The directional buttons (dpad) seems inconsistent when trying to push in a particular direction
