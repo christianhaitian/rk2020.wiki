@@ -1,6 +1,11 @@
 # Charging the rk2020 when off
 - In order to charge the rk2020 while off, the spi has to be updated.  There is a spi update available that can be downloaded.  See the [SPI FAQ section](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it) for more info on this. 
 
+# The unit is slow to charge
+- As of 8/11/20, rkconsole is still working on a spi update that will hopefully address this issue for older rk2020 units.  This has supposedly been addressed in the new console revisions.  To determine if you have a new revision, the new revisions no longer has a reset button at the bottom of the unit located near the speaker hole.
+- If you're comfortable with soldering, there is a mod that can be done to the unit that involves installing a 2A charging module [Amazon](https://www.amazon.com/gp/product/B0836J8LR4/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1).  Below is an image to the appropriate soldering points for this.  Here's a [video link](https://www.youtube.com/watch?v=jLCZh3cRG4Q) of the process being completed. \
+![Charging Mod pic](https://github.com/christianhaitian/rk2020/raw/master/Charging_Mod.jpeg)
+
 # The directional buttons (dpad) seems inconsistent when trying to push in a particular direction
 - There are posts on each direction of the dpad that seem to be too long that causes this issue.  This can be corrected by carefully disassembling the unit and using a pair of small [flush cutting side cutters](https://www.amazon.com/Electrical-Cutting-Internal-Cutters-Running/dp/B071R2M513/ref=sr_1_3?dchild=1&keywords=flush+cutting+side+cutter&qid=1592831915&s=power-hand-tools&sr=1-3), carefully cut them down so they are flush with the dpad.  A small file may work as well, just be careful to not file the rest of the dpad itself.  I don't recommend any motorized tools with a sanding bit like a rotary tool (ex. Dremel) as those tend to melt plastic due to how fast they rotate.
 
