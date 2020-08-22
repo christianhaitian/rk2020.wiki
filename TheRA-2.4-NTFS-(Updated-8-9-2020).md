@@ -2,7 +2,7 @@
 
 # THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2.3 on 8/9/2020)
 
-# !!!ATTENTION!!!  This distribution is not compatible with the new RK2020 revision.  This will be addressed once I get a new revision so I can resolve this.  The new revision units are the ones that do not have a reset button located at the bottom of the unit between the SD card slot and the speaker cut out.  This also includes the new aluminum units.
+# !!!ATTENTION!!!  This distribution may not compatible with the new RK2020 revision.  This will be addressed once I get a new revision so I can resolve this.  The new revision units are the ones that do not have a reset button located at the bottom of the unit between the SD card slot and the speaker cut out.  This also includes the new aluminum units.
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
