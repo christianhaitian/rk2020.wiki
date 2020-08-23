@@ -1,4 +1,4 @@
-## RK2020 – Fast charge mod
+## RK2020 – Fast charge mod by Bozzy
 
 ### PART 1: Installing 2 A charging module
 
