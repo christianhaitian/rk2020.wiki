@@ -1,3 +1,5 @@
+# !!!Attention!!! Many of these issues have been resolved in the new revision units.  The new revision units do not have a reset button located near the speaker cut out on the bottom of the unit.
+
 # Charging the rk2020 when off
 - In order to charge the rk2020 while off, the spi has to be updated.  There is a spi update available that can be downloaded.  See the [SPI FAQ section](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it) for more info on this. 
 - **This has been resolved in the new revision units.**
