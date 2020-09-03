@@ -1,5 +1,7 @@
 ## RK2020 – Fast charge mod by Bozzy
 
+# !!!Attention!!! This mod is not needed on new revision units.  The new revision units do not have a reset button located near the speaker cut out on the bottom of the unit.
+
 ### PART 1: Installing 2 A charging module
 
 What it does:
