@@ -36,6 +36,10 @@ For Drastic (NDS emulator)
 
 To exit the emulator, do so through the Drastic menu.
 
+For Pico-8
+
+To exit the system, hit the Start button then Option then select Shutdown.
+
 For PPSSPP (PSP emulator)
 
 - R2: PPSSPP Menu
