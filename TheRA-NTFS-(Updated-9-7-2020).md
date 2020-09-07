@@ -67,7 +67,7 @@
   - journal-flush
   - ModemManager
   - polkit
-- Add lr-fuze (ZX Spectrum) retroarch core.
+- Add lr-fuse (ZX Spectrum) retroarch core.
   - Use L2 to display onscreen keyboard.
 - Replaced bluemsx (MSX and MSX2) standalone core with fMSX retroarch core.
 - Moved PPSSPP and Drastic save locations to PSP and NDS roms folders respectively.
