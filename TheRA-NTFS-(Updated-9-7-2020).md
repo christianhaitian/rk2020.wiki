@@ -44,7 +44,7 @@
 - Slightly better performing PPSSPPSDL executable
 - Updated PPSSPPSDL to allow exiting by hitting select and start buttons together
 - Updates for base OS
-- Updated retroarch 32 bit and 64 bit executables to version 1.8.9
+- Updated retroarch 32 bit and 64 bit executables to version [1.8.9](https://www.libretro.com/index.php/retroarch-1-8-9-released/)
 - Atomiswave now boots using the flycast libretro emulator core
 - Setup samba shares to be secured with odroid login
 - Moved Quake and Pico-8 into /roms/ports folder and ports menu for menu consolidation purposes
@@ -72,7 +72,7 @@
 - Replaced bluemsx (MSX and MSX2) standalone core with fMSX retroarch core.
 - Moved PPSSPP and Drastic save locations to PSP and NDS roms folders respectively.
 - Add system logging start and stop to options menu (For debugging system issues only)
-- Updated retroarch to version 1.9.0
+- Updated retroarch to version [1.9.0](https://www.libretro.com/index.php/retroarch-1-9-0-released/)
 - Enlarge retroarch notification gui size for better readability
 
 # Instructions for loading:
