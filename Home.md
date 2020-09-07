@@ -13,7 +13,7 @@ This device is a functional replica of the Odroid Go Advance 1.0 with some diffe
 
 ### Where you can get this device from:
 
-# !!!WARNING!!! - Be careful as there are many fake rk2020 units being sold on Amazon and probably on other online sites like eBay.  When in doubt, get it directly from rkconsole.  I can vouch for the Amazon link I posted below as that's where I got my unit from.
+# !!!WARNING!!! - Be careful as there are many fake rk2020 units being sold on Amazon and probably on other online sites like eBay.  When in doubt, get it directly from rkconsole. 
 
 Slow shipping, will be the authentic unit with the latest hardware revision and cheaper price - https://rkconsole.com/
 
