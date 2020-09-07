@@ -152,13 +152,13 @@ Bios: bios_E.sms (optional), bios_U.sms (optional), bios_J.sms (optional)
 Emulator: fMSX \
 Rom Folder: msx \
 Extensions: .cas .CAS .dsk .DSK .msx1 .MSX1 .msx2 .MSX2 .rom .ROM \
-Bios: See this link for more details.  https://retropie.org.uk/docs/MSX/#bluemsx-bios-list
+Bios: See this link for more details.  https://docs.libretro.com/library/fmsx/
 
 ### MSX2
 Emulator: fMSX \
 Rom Folder: msx2 \
 Extensions: .cas .CAS .dsk .DSK .msx1 .MSX1 .msx2 .MSX2 .rom .ROM \
-Bios: See this link for more details.  https://retropie.org.uk/docs/MSX/#bluemsx-bios-list
+Bios: See this link for more details. https://docs.libretro.com/library/fmsx/
 
 ### Naomi
 Emulator: lr-flycast \
