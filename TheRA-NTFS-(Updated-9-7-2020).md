@@ -1,6 +1,6 @@
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-# THeRA 2.4 NTFS custom rom for rk2020 emulation gaming device (Updated to V2.3 on 8/9/2020)
+# TheRA NTFS (formerly THeRA 2.4 NTFS) custom rom for rk2020 emulation gaming device (Updated to V3 on 9/7/2020)
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
@@ -59,12 +59,27 @@
 - Added Freeplay emulationstation theme (Thanks to rxbrad)
 - Hostname has been changed from goadvance to rk2020
 - Added messaging for the NTFS partition expansion process
+## V3 Update (9/7/2020)
+- Disable various systemd services to minimize on stuttering due to unnecessary IO processing
+  - rsyslog
+  - logrotate
+  - journald
+  - journal-flush
+  - ModemManager
+  - polkit
+- Add lr-fuze (ZX Spectrum) retroarch core.
+  - Use L2 to display onscreen keyboard.
+- Replaced bluemsx (MSX and MSX2) standalone core with fMSX retroarch core.
+- Moved PPSSPP and Drastic save locations to PSP and NDS roms folders respectively.
+- Add system logging start and stop to options menu (For debugging system issues only)
+- Updated retroarch to version 1.9.0
+- Enlarge retroarch notification gui size for better readability
 
 # Instructions for loading:
 
 **DO NOT MANUALLY EXPAND THE EASYROM NTFS PARTITION AS THIS WILL BE DONE AT FIRST BOOT OF THIS IMAGE.  Manually expanding the NTFS partition prior to the first boot of this distro will cause the distro to hang and not complete the boot up process.  If the partition expansion fails for some reason, you can use tools such as Gparted for linux or Minitool Partition Wizard for Windows to expand the NTFS partition.**
 
-**This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!  Do not use low quality or no name brand SD cards.  Those will most likely fail quickly, cause inconsistent emulation performance, or booting up.**  
+**This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!  Do not use low quality or no name brand SD cards.  Those will most likely fail quickly, cause inconsistent emulation performance, or fail in booting up.**  
 
 **It is recommended that you use a good name brand SD card such as Sandisk, Samsung, or PNY.  For a dependable list of good name brand cards, please check this [link](https://www.techradar.com/news/best-sd-and-microsd-memory-cards).**  
 
@@ -94,15 +109,15 @@
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
-### ATTENTION CURRENT TheRA 2.4 NTFS v2.2 USERS ###
-You can update your existing distro to v2.3 without having to re-image your SD card.  You're on TheRA 2.4 NTFS v2.2 if you downloaded the distro on 7/18/2020 or later prior to 8/9/2020.  From your rk2020 with TheRA NTFS v2.2 distro loaded and connected to your network.  Use your preferred SSH client (EX. putty) and login to your unit (odroid/odroid).  Copy the following command, press enter and follow the instructions as shown on the screen.  Internet connection is required throughout the update process.
+### ATTENTION CURRENT TheRA 2.4 NTFS v2.3 USERS ###
+You can update your existing distro to TheRA NTFS v3 without having to re-image your SD card.  You're on TheRA 2.4 NTFS v2.3 if you downloaded or updated your current distro on 8/9/2020 or later.  From your rk2020 with TheRA 2.4 NTFS v2.3 distro loaded and connected to your network.  Use your preferred SSH client (EX. putty) and login to your unit (odroid/odroid).  Copy the following command, press enter and follow the instructions as shown on the screen.  Internet connection is required throughout the update process.
 
-`wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update1/TheraUpdate1.sh -O TheraUpdate1.sh && sudo chmod 777 TheraUpdate1.sh && sudo ./TheraUpdate1.sh`
+`wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update3/TheraUpdate3.sh -O TheraUpdate3.sh && sudo chmod 777 TheraUpdate3.sh && sudo ./TheraUpdate3.sh`
 
 ### Download Links
-Mega - https://mega.nz/file/fUAj3KaC#vtM4ez_lZ0jR7JKQ3Cv0w3FaPtYV3ovOFtRW2zckkSk \
-Gdrive - https://drive.google.com/file/d/1IVSD1cdI4_jtZYdNNryCNHHh5h9-aAod/view?usp=sharing \
-OneDrive - https://1drv.ms/u/s!AmavN31ScHcitXvimxJCbTbZfYl_?e=vg43FW
+Mega - https://mega.nz/file/6FwzxDqJ#EIXHSbDVW2sEenMackVh8kGoZ84wXU0GN9gku3gwnHk \
+Gdrive - https://drive.google.com/file/d/1ferT4hr6XKzaHjpuFvDZyOqXGYb1v2n9/view?usp=sharing \
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitX6uqygkMqsL4QBd?e=OqH6ve
 
 ### Credits and Thanks
 Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
