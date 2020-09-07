@@ -149,15 +149,15 @@ Extensions: .7z .bin .sms .zip \
 Bios: bios_E.sms (optional), bios_U.sms (optional), bios_J.sms (optional)
 
 ### MSX
-Emulator: bluemsx standalone \
+Emulator: fMSX \
 Rom Folder: msx \
-Extensions: .rom .ROM .zip .ZIP \
+Extensions: .cas .CAS .dsk .DSK .msx1 .MSX1 .msx2 .MSX2 .rom .ROM \
 Bios: See this link for more details.  https://retropie.org.uk/docs/MSX/#bluemsx-bios-list
 
 ### MSX2
-Emulator: bluemsx standalone \
+Emulator: fMSX \
 Rom Folder: msx2 \
-Extensions: .rom .ROM \
+Extensions: .cas .CAS .dsk .DSK .msx1 .MSX1 .msx2 .MSX2 .rom .ROM \
 Bios: See this link for more details.  https://retropie.org.uk/docs/MSX/#bluemsx-bios-list
 
 ### Naomi
@@ -344,6 +344,12 @@ Bios: None
 Emulator: lr-mednafen-wswan (aka lr-beetle-wswan) \
 Rom Folder: wonderswancolor \
 Extensions: .wsc .WSC .pc2 .PC2 .zip .ZIP .7z .7Z \
+Bios: None
+
+### ZX Spectrum
+Emulator: lr-fuse \
+Rom Folder: zxspectrum \
+Extensions: .sna .SNA .szx .SZX .z80 .Z80 .tap .TAP .tzx .TZX .gz .GZ .udi .UDI .mgt .MGT .img .IMG .trd .TRD .scl .SCL .dsk .DSK \
 Bios: None
 
 # Ports
