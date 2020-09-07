@@ -213,7 +213,7 @@ Bios: None
 Emulator: lr-nekop2 \
 Rom Folder: pc98 \
 Extensions: .d88 .D88 .hdi .HDI .zip .ZIP \
-Bios: See this link for more details.  https://docs.libretro.com/library/neko_project_ii_kai/
+Bios: See this link for more details.  https://docs.libretro.com/library/neko_project_ii_kai/#bios
 
 ### PC
 Emulator: lr-dosbox \
