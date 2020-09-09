@@ -58,7 +58,11 @@ To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA 2.4 NT
 - Hit Select+X to exit the retroarch menu or hit the B button to go back and hit the resume option.
 
 ## Q. What is a SPI and how do I update it?
-### A. In simplest terms, it functions like a bios of the unit.  As of 7/16/2020, the only update available is one that allows the unit to be charged while off.  **!!!ATTENTION!!! Do not update new revision units with this SPI.  New revision units do not need this update and may be negatively impacted by this update.**  To update the SPI, follow the instructions below:
+### A. In simplest terms, it functions like a bios of the unit.  As of 7/16/2020, the only update available is one that allows the unit to be charged while off.  
+
+**!!!ATTENTION!!! Do not update new revision units with this SPI.  New revision units do not need this update and may be negatively impacted by this update.**  
+
+To update the SPI, follow the instructions below:
 1. Downloaded this [rk2020 spi update](https://mega.nz/file/RwgV0RhT#OvH-4zF_OVKtaxxJ6EN3930RCfvMFQD2TDds2uZhvRs) ([Alternative link in case the mega link stops working unexpectedly](https://github.com/christianhaitian/rk2020/raw/master/uboot%20for%20%20rk2020%20beta-2020-06-10.zip))
 2. Unzip (Only if you downloaded it from the alternative link.  The regular mega link is not zipped.) and burn the spi update firmware image on a separate blank micro SD card using a media imaging tool such as [win32diskimager](https://sourceforge.net/projects/win32diskimager/), [Etcher](https://www.balena.io/etcher/), or [DD in Linux](https://www.geeksforgeeks.org/dd-command-linux/).
    - A micro SD card as small as 1GB will work as the firmware image is less than 50MBs in size.
