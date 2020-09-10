@@ -59,18 +59,21 @@ Bios: None
 
 ### CPS 1
 Emulator: lr-fbneo \
+Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: cps1 \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: None
 
 ### CPS 2
 Emulator: lr-fbneo \
+Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: cps2 \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: None
 
 ### CPS 3
 Emulator: lr-fbneo \
+Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: cps3 \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: None
@@ -169,6 +172,7 @@ Bios: naomi.zip (*need to be placed in a folder named dc within the bios folder*
 
 ### Neo Geo
 Emulator: lr-fbneo \
+Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: neogeo \
 Extensions: .zip .ZIP .7z .7Z \
 Bios: neogeo.zip
