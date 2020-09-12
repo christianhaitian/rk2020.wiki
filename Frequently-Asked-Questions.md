@@ -1,15 +1,15 @@
 # Table of Contents:
 
-1. [How do I SSH into TheRA 2.4 NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-ssh-into-thera-24-ntfs)
+1. [How do I SSH into TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-ssh-into-thera-ntfs)
 2. [I was using Paragon software to add, remove, or modify files on the SD card and now my unit won't boot with the card.  What could be wrong?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-i-was-using-paragon-software-to-add-remove-or-modify-files-on-the-sd-card-and-now-my-unit-wont-boot-with-the-card--what-could-be-wrong)
-3. [What are the global event keys and emulator event keys in TheRA 2.4 NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-are-the-global-event-keys-and-emulator-event-keys-in-thera-24-ntfs)
+3. [What are the global event keys and emulator event keys in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-are-the-global-event-keys-and-emulator-event-keys-in-thera-24-ntfs)
 4. [I can't seem to insert coins in some MAME games.  How do I fix this?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-i-cant-seem-to-insert-coins-in-some-mame-and-cps-games--how-do-i-fix-this)
 5. [What is a SPI and how do I update it?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it)
 6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 7. [How can I check if I've got a fake RK2020 unit or not?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-check-if-ive-got-a-fake-rk2020-unit-or-not)
 8. [My unit doesn't seem to boot from the SD card anymore.  What could be the issue?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-my-unit-doesnt-seem-to-boot-from-the-sd-card-anymore--what-could-be-the-issue)
 
-## Q. How do I SSH into TheRA 2.4 NTFS?
+## Q. How do I SSH into TheRA NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
 - Go to the **Odroid Options** menu and select **WIFI**.  
 - Then hit the **R1** button to go to the **+** sign and click the A button to add your wifi details.  
@@ -18,13 +18,13 @@
 - Be sure to select **Enable Remote Services** so that SSH is enabled before attempting to connect.  
 - User and Password credentials are odroid/odroid.
 ## Q. I was using Paragon software to add, remove, or modify files on the SD card and now my unit won't boot with the card.  What could be wrong?
-### A. The most probable issue is a corrupted ext4 partition on the SD card.  There's been a common occurrence of Paragon corrupting the ext4 partition on SD cards.  It's best to use a Linux machine (or a Linux VM) to manage files on the ext4 partition of the SD card.  You can try to fix the ext4 partition by following the steps in [this link](https://www.platfrastructure.life/post/rpi_boot_repair/), or simply reimage the card.  The [TheRA 2.4 NTFS](https://github.com/christianhaitian/rk2020/wiki/TheRA-2.4-NTFS-(Updated-7-18-2020)) image linked from this wiki provides a NTFS partition for the Roms and Bios folder that is easily accessible from Windows without any additional software and is easier for managing such files as you don't have to have a Linux machine or VM.
+### A. The most probable issue is a corrupted ext4 partition on the SD card.  There's been a common occurrence of Paragon corrupting the ext4 partition on SD cards.  It's best to use a Linux machine (or a Linux VM) to manage files on the ext4 partition of the SD card.  You can try to fix the ext4 partition by following the steps in [this link](https://www.platfrastructure.life/post/rpi_boot_repair/), or simply reimage the card.  The [TheRA NTFS](https://github.com/christianhaitian/rk2020/wiki/TheRA-NTFS-(Updated-7-18-2020)) image linked from this wiki provides a NTFS partition for the Roms and Bios folder that is easily accessible from Windows without any additional software and is easier for managing such files as you don't have to have a Linux machine or VM.
 
  ### The other possible issues are:
   - The SD card itself is bad.  The original SD card that comes with these units are of unknown quality and are most likely low quality.  
   - The SD card reader on the RK2020 may be bad.  At which point, you would need to repair, replace, or return the unit.
 
-## Q. What are the global event keys and emulator event keys in TheRA 2.4 NTFS?
+## Q. What are the global event keys and emulator event keys in TheRA NTFS?
 ### A. ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)  
 
 For Drastic (NDS emulator)
@@ -44,7 +44,7 @@ For PPSSPP (PSP emulator)
 
 - R2: PPSSPP Menu
 
-To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA 2.4 NTFS v2.3, you can also hit Select and Start together to exit the emulator as well.
+To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA NTFS v2.3, you can also hit Select and Start together to exit the emulator as well.
 
 ## Q. I can't seem to insert coins in some MAME and CPS games.  How do I fix this?
 ### A. For some reason, select for credit doesn’t work for some games in MAME and CPS.  If you change the coin button to something else like R2 or L2, it works.  Below are the instructions you can follow to do this:
@@ -75,7 +75,7 @@ To update the SPI, follow the instructions below:
 ### A. As of the writing of this entry (7/16/2020), it can not be removed.  It’s unfortunately a "feature" of the emulator for the time being.
 
 ## Q. How can I check if I've got a fake RK2020 unit or not?
-### A. If you're using TheRA 2.4 NTFS v2.3 or newer, you can use the RK2020 Genuine Check tool in the Emulationstation options menu.  
+### A. If you're using TheRA NTFS v2.3 or newer, you can use the RK2020 Genuine Check tool in the Emulationstation options menu.  
 To manually check this, you can verify the CPU specs via ssh by doing `cat /proc/cpuinfo` you want to see the following ![](https://github.com/christianhaitian/rk2020/blob/master/valid_chip.png?raw=true)
 For memory, you can check memory amount via top command.
 You want to see this amount total ![](https://github.com/christianhaitian/rk2020/blob/master/valid_mem.png?raw=true) 
