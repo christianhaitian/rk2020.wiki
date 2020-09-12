@@ -2,7 +2,7 @@
 
 1. [How do I SSH into TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-ssh-into-thera-ntfs)
 2. [I was using Paragon software to add, remove, or modify files on the SD card and now my unit won't boot with the card.  What could be wrong?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-i-was-using-paragon-software-to-add-remove-or-modify-files-on-the-sd-card-and-now-my-unit-wont-boot-with-the-card--what-could-be-wrong)
-3. [What are the global event keys and emulator event keys in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-are-the-global-event-keys-and-emulator-event-keys-in-thera-24-ntfs)
+3. [What are the global event keys and emulator event keys in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-are-the-global-event-keys-and-emulator-event-keys-in-thera-ntfs)
 4. [I can't seem to insert coins in some MAME games.  How do I fix this?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-i-cant-seem-to-insert-coins-in-some-mame-and-cps-games--how-do-i-fix-this)
 5. [What is a SPI and how do I update it?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-what-is-a-spi-and-how-do-i-update-it)
 6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
