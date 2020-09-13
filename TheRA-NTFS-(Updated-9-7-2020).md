@@ -49,7 +49,7 @@
 - Setup samba shares to be secured with odroid login
 - Moved Quake and Pico-8 into /roms/ports folder and ports menu for menu consolidation purposes
   - Add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /roms/bios/pico-8 folder and add your .png game files to /roms/ports/pico-8 folder then start pico-8 from Ports in emulationstation menu
-  - Add add your own pak0.pak and pak1.pak files into the roms/ports/quake folder
+  - Add add your own pak0.pak and pak1.pak files into the roms/ports/quake/quakepaks folder
 - Set default screensaver mode to black screen
 - Added Fix NTFS Partition tool to the Emulationstation options menu in case of suspected mild corruption of the NTFS partition
   -  The need to use this tool should be rare if ever needed unless there's been multiple unexpected shutdowns or a bad SD card.  Some signs to watch for are missing roms and slow loading of rom lists
