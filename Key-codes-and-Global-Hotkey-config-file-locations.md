@@ -9,12 +9,12 @@
 * B = 304
 * X = 307
 * Y = 308
-* Select = 704 = OGA f1
-* Start = 709 = OGA f6
+* Select = 704 = OGA F1
+* Start = 709 = OGA F6
 * L1 = 310
-* L2 = 706 = OGA f3
+* L2 = 706 = OGA F3
 * R1 = 311
-* R2 = 707 = OGA f4
+* R2 = 707 = OGA F4
 
 # Global Hotkey config file locations:
 
