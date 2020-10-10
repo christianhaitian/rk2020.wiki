@@ -95,6 +95,7 @@
    -  Device is ready once the Emulationstation menu is displayed.
    -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
+      - **Do not delete any of the existing folders in the EASYROMS (roms) folder or any of their existing contents.  There are some dependencies in some of these folders (ex. PSP and NDS) that's needed for those emulators to work correctly.**
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
 -  Linux users (Instructions are based on Ubuntu 16.04 as this is the Linux OS I use):
