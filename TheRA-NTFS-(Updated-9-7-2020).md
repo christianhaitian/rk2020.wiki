@@ -74,6 +74,32 @@
 - Add system logging start and stop to options menu (For debugging system issues only)
 - Updated retroarch to version [1.9.0](https://www.libretro.com/index.php/retroarch-1-9-0-released/)
 - Enlarge retroarch notification gui size for better readability
+## V3.1 Update (10/16/2020)
+- Updated Emulationstation to Emulationstation-FCAMOD by fabricecaruso.  Thanks to sana2dang for volume, brightness, battery and wifi logo for ES top bar.
+  -Allows for core changes per system and per game. See FAQ for more information about this.
+  -Much faster load speed especially with large game libraries.
+  -Supports more themes like EmuElec's carbon theme
+- Added 5 additional Emulationstation Themes 
+  - EmuElec Carbon Theme by shantigilbert, updated for TheRA-NTFS by tiduscrying
+  - Switch theme by lilbud, updated for TheRA-NTFS by Jetup
+  - SuperRetroBoy theme by Travis Wilson, updated for TheRA-NTFS by tiduscrying
+  - GBZ35 theme by rxbrad, updated for TheRA-NTFS by tiduscrying
+  - Minimal theme by tlayne, updated for TheRA-NTFS by Jetup
+  - dosirak theme, updated for TheRA-NTFS by Jetup
+- Added support for video snaps in Emulationstation
+- Added RGA Scaling option in Retroarch for sharper clear text in some systems like Dreamcast
+  - Available and can be activated in the retroarch menu (Settings-->Video-->RGA Scaling)
+- Kernel modifications for better overall system performance and wifi sleep fix.
+- Added 7z and 7Z as compatible and recognizable extensions for flycast core based emulators in es_systems.cfg (Atomiswave, Naomi, and Dreamcast)
+- Fixed RK2020 Genuine Check
+- Add Update option for future easy updates
+- Added ability to use L1+R1+Start+Select to open the menu and exit the search dialog box with the start button in order to restore the retroarch hotkeys.  See this [link](https://forums.libretro.com/t/rare-hotkey-issue-on-windows-10-retroarch-pc/21311/3) for more info on this rare issue.
+- Added 5 additional ports (Cannonball, Cave Story, Doom 1, Doom 2 and Rick Dangerous)
+- Fixed Quake shell script
+- Fixed Atari800/Atari5200 bios location
+- Fixed ntfsresize commandline switch which could cause occassional hangup during initial ntfs partition expansion.
+- Addressed occasional retroarch hotkey issue.  (You can use L1+L2+Start+Select) to open menu if the retroarch hotkeys stop working while in game)
+- Fixed some retroarch32 default keymap issues.
 
 # Instructions for loading:
 
@@ -117,9 +143,9 @@ You can update your existing distro to TheRA NTFS v3 without having to re-image 
 `wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update3/TheraUpdate3.sh -O TheraUpdate3.sh && sudo chmod 777 TheraUpdate3.sh && sudo ./TheraUpdate3.sh`
 
 ### Download Links
-Mega - https://mega.nz/file/6FwzxDqJ#EIXHSbDVW2sEenMackVh8kGoZ84wXU0GN9gku3gwnHk \
-Gdrive - https://drive.google.com/file/d/1ferT4hr6XKzaHjpuFvDZyOqXGYb1v2n9/view?usp=sharing \
-OneDrive - https://1drv.ms/u/s!AmavN31ScHcitX6uqygkMqsL4QBd?e=OqH6ve
+Mega -  \
+Gdrive -  \
+OneDrive - 
 
 ### Credits and Thanks
 Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
