@@ -1,24 +1,27 @@
 # Important Notes:
 
--  All retroarch emulators (ex. Those that start with lr in the front of the emulator names in the list below) have controller configurations setup automatically by Retroarch.  You can hit Select+X, then go to settings, controllers to review and change to your liking.
+-  This information is based on TheRA-NTFS v3.1 and RGB10 Edition released on 10/16/2020 or later.
+-  All retroarch emulator cores (ex. Those that start with lr in the front of the emulator names in the list below) have controller configurations setup automatically by Retroarch.  You can hit Select+X, then go to settings, controllers to review and change to your liking.
 -  Rom folders are located in either /roms when accessing the device via network or from the EASYROMS folder in Windows or Linux if accessing the micro SD card in a micro SD card reader directly on a PC.
 -  All bios files go into the bios folder located in the roms (EASYROMS) folder unless specifically stated otherwise in the emulators list below.
 -  Any systems listed below that have a standalone emulator will most likely not have controls that can be reconfigured.
+-  Any systems below with multiple emulator cores available will have a default emulator core **bolded** and in parentheses().
+   - Required file extensions and rom versions are based on default emulator core requirements.
 -  Since much of this is similar to retropie, more information about these emulators can be found at the retropie wiki located at https://retropie.org.uk/docs/ under the Emulation section.
 
 # Emulators
 
 ### Arcade
-Emulator: lr-fbneo  \
+Emulator: (**lr-fbneo**) fbalpha2012 fbalpha2016 fbalpha2018 \
 Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: arcade \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: pgm.zip (for PGM games only like Knights of Valour and DoDonPachi)
 
 ### Atomiswave
-Emulator: lr-flycast \
+Emulator: (**lr-flycast**) lr-flycast_xtreme lr-reicast_xtreme \
 Rom Folder: atomiswave \
-Extensions: .ist .IST .zip .ZIP .bin .BIN \
+Extensions: .7z .7Z .ist .IST .zip .ZIP .bin .BIN \
 Bios: awbios.zip (*need to be placed in a folder named dc within the bios folder*)
 
 ### Atari 2600
@@ -32,6 +35,7 @@ Emulator: lr-atari800 \
 Rom Folder: atari800 or atari5200 or atarixegs \
 Extensions: .a52 .A52 .atr .bin .BIN .rom .ROM .xex .XEX .zip .ZIP  \
 Bios: ATARIXL.ROM and ATARIBAS.ROM and ATARIOSA.ROM and ATARIOSB.ROM and 5200.rom
+Note: Since these three systems use the same emulator core, when trying to launch a game, you'll have to go into the retroarch menu then options, and set the system Atari System mode to 400/800, 5200 or 130XE.  Little annoying if you want to go back and forth between these three systems constantly but it's how the emulator is designed.
 
 ### Atari 7800
 Emulator: lr-prosystem \
@@ -40,7 +44,7 @@ Extensions: .a78 .A78 .zip .ZIP \
 Bios: 7800 BIOS (U).rom
 
 ### Atari Lynx
-Emulator: lr-handy \
+Emulator: (**lr-handy**) lr-mednafen_lynx \
 Rom Folder: atarilynx \
 Extensions: .lnx .LNX .zip .ZIP \
 Bios: lynxboot.img (optional)
@@ -58,30 +62,30 @@ Extensons: .d64 .D64 .zip .ZIP .7z .7Z .t64 .T64 .crt .CRT \
 Bios: None
 
 ### CPS 1
-Emulator: lr-fbneo \
+Emulator: (**lr-fbneo**) fbalpha2012 fbalpha2016 fbalpha2018 \
 Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: cps1 \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: None
 
 ### CPS 2
-Emulator: lr-fbneo \
+Emulator: (**lr-fbneo**) fbalpha2012 fbalpha2016 fbalpha2018 \
 Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: cps2 \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: None
 
 ### CPS 3
-Emulator: lr-fbneo \
+Emulator: (**lr-fbneo**) fbalpha2012 fbalpha2016 fbalpha2018 \
 Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: cps3 \
 Extensions: .zip .ZIP .7z .7Z .cue .CUE \
 Bios: None
 
 ### Dreamcast
-Emulator: lr-flycast-xtreme or lr-flycast \
+Emulator: (**lr-flycast**) lr-flycast_xtreme lr-reicast_xtreme \
 Rom Folder: dreamcast \
-Extensions: .gdi .GDI .cdi .CDI .cue .CUE \
+Extensions: .7z .7Z .gdi .GDI .cdi .CDI .cue .CUE \
 Bios: dc_boot.bin, dc_flash.bin (*need to be placed in a folder named dc within the bios folder*)
 
 ### Dreamcast VMU
@@ -91,13 +95,13 @@ Extensions: .vms .VMS .bin .BIN \
 Bios: None
 
 ### Famicom Disk System
-Emulator: lr-nestopia \
+Emulator: (**lr-nestopia**) lr-fceumm \
 Rom Folder: fds \
 Extensions: .nes .NES .unif .UNIF .unf .UNF .fds .FDS .zip .ZIP .7z .7Z \
 Bios: disksys.rom
 
 ### Game Boy
-Emulator: lr-gambatte \
+Emulator: (**lr-gambatte**) lr-mgba lr-tgbdual \
 Rom Folder: gb \
 Extensions: .gb .GB .gbc .GBC .dmg .DMG .zip .ZIP .7z .7Z \
 Bios: gb_bios.bin (optional)
@@ -109,7 +113,7 @@ Extensions: .gb .GB .gbc .GBC .gba .GBA .zip .ZIP .7z .7Z \
 Bios: gba_bios.bin (optional), gb_bios.bin (optional), gbc_bios.bin (optional), sgb_bios.bin (optional)
 
 ### Game Boy Color
-Emulator: lr-gambatte \
+Emulator: (**lr-gambatte**) lr-mgba lr-tgbdual \
 Rom Folder: gbc \
 Extensions: .gb .GB .gbc .GBC .dmg .DMG .zip .ZIP .7z .7Z \
 Bios: gbc_bios.bin (optional)
@@ -121,7 +125,7 @@ Extensions: .bin .BIN .gg .GG .zip .ZIP .7z .7Z \
 Bios: bios.gg (optional)
 
 ### Genesis/Megadrive
-Emulator: lr-genesis_plus_gx \
+Emulator: (**lr-genesis_plus_gx**) lr-picodrive \
 Rom Folder: megadrive or genesis \
 Extensions: .mdx .MDX .md .MD .smd .SMD .gen .GEN .bin .BIN .zip .ZIP .7z .7Z \
 Bios: bios_MD.bin (optional)
@@ -147,7 +151,7 @@ Required Rom Set version: MAME 0.139 \
 Bios: None
 
 ### Master System
-Emulator: lr-genesis_plus_gx \
+Emulator: (**lr-genesis_plus_gx**) lr-picodrive \
 Rom Folder: mastersystem \
 Extensions: .7z .bin .sms .zip \
 Bios: bios_E.sms (optional), bios_U.sms (optional), bios_J.sms (optional)
@@ -165,13 +169,13 @@ Extensions: .cas .CAS .dsk .DSK .msx1 .MSX1 .msx2 .MSX2 .rom .ROM \
 Bios: See this link for more details. https://docs.libretro.com/library/fmsx/#bios
 
 ### Naomi
-Emulator: lr-flycast \
+Emulator: (**lr-flycast**) lr-flycast_xtreme lr-reicast_xtreme \
 Rom Folder: naomi \
-Extensions: .ist .IST .zip .ZIP .bin .BIN .dat .DAT \
+Extensions: .7z .7Z .ist .IST .zip .ZIP .bin .BIN .dat .DAT \
 Bios: naomi.zip (*need to be placed in a folder named dc within the bios folder*)
 
 ### Neo Geo
-Emulator: lr-fbneo \
+Emulator: (**lr-fbneo**) lr-fbalpha2012 \
 Required ROM Version: FBAlpha v0.2.97.44 (v0.2.97.40, v0.2.97.42 and v0.2.97.43 may work as well) \
 Rom Folder: neogeo \
 Extensions: .zip .ZIP .7z .7Z \
@@ -190,7 +194,7 @@ Extensions: .ngp .NGP .ngc .NGC .zip .ZIP \
 Bios: None
 
 ### Nintendo 64
-Emulator: lr-parallel-n64 \
+Emulator: (**lr-parallel-n64**) lr-mupen64plus_next lr-glupen64 \
 Rom Folder: n64 \
 Extensions: .z64 .Z64 .n64 .N64 .v64 .V64 \
 Bios: None
@@ -208,7 +212,7 @@ Extensions: .zip .ZIP .nds .NDS \
 Bios: nds_bios_arm7.bin (optional), nds_bios_arm9.bin (optional), nds_firmware.bin (optional)
 
 ### Nintendo Entertainment System (NES)/Famicom
-Emulator: lr-nestopia \
+Emulator: (**lr-nestopia**) lr-fceumm \
 Rom Folder: nes or famicom \
 Extensions: .nes .NES .zip .ZIP \
 Bios: None
@@ -244,7 +248,7 @@ Extensions: .chd .CHD .zip .ZIP .cue .CUE .ccd .CCD .toc .TOC \
 Bios: pcfx.rom
 
 ### Playstation 1 (PSX)
-Emulator: lr-pcsx-rearmed \
+Emulator: (**lr-pcsx-rearmed**) lr-duckstation \
 Rom Folder: psx \
 Extensions: .cue .CUE .img .IMG .mdf .MDF .pbp .PBP .toc .TOC .cbn .CBN .m3u .M3U .ccd .CCD .chd .CHD .zip .ZIP .7z .7Z .iso .ISO \
 Bios: psxonpsp660.bin, scph101.bin, scph7001.bin, scph5501.bin, scph1001.bin
@@ -274,13 +278,13 @@ Extensions: .32x .32X .7z .7Z .bin .BIN .md .MD .smd .SMD .zip .ZIP \
 Bios: None
 
 ### Sega CD
-Emulator: lr-genesis-plus-gx \
+Emulator: (**lr-genesis_plus_gx**) lr-picodrive \
 Rom Folder: segacd \
 Extensions: .bin .BIN .chd .CHD .cue .CUE .iso .ISO \
 Bios: bios_CD_U.bin, bios_CD_E.bin, bios_CD_J.bin
 
 ### SG 1000
-Emulator: lr-genesis-plus-gx \
+Emulator: lr-genesis_plus_gx \
 Rom Folder: sg-1000 \
 Extensions: .7z .7Z .bin .BIN .sg .SG .zip .ZIP \
 Bios: None
@@ -359,11 +363,23 @@ Bios: None
 
 # Ports
 
-### Quake 1
-Emulator: lr-tyrquake \
-Location to place .pak files: ports/quake/quakepaks \
-Extensions: .pak \
-Bios: None
+### Cannonball (OutRun)
+Instructions: Add the OutRun Revision B ROMs into /roms/ports/cannonball folder then start Cannonball from Ports in emulationstation menu.  For exact naming of roms, view this [link](https://github.com/djyt/cannonball/blob/master/roms/roms.txt)
+
+### Cave Story
+Instructions: Cave Story files are already included and ready to go.  Just start Cave Story from Ports in emulationstation menu.
+
+### Doom 1
+Instructions: Add Doom.wad file to /roms/ports/doom folder then start Doom from Ports in emulationstation menu.  For music, separate mp3 files need to be included in the same directory as the wad.  view this [link](https://www.reddit.com/r/vitahacks/comments/4y30ui/howto_use_mp3_music_with_prboom_or_at_least_doom_1/) for more information.
+
+### Doom 2
+Instructions: Add Doom2.wad file to /roms/ports/doom2 folder then start Doom 2 from Ports in emulationstation menu.    For music, separate mp3 files need to be included in the same directory as the wad.  view this [link](https://www.reddit.com/r/vitahacks/comments/4y30ui/howto_use_mp3_music_with_prboom_or_at_least_doom_1/) for more information.
 
 ### Pico-8
 Instructions: Add the contents of your purchased Pico-8 Raspberry Pi Pico-8 zip to /roms/bios/pico-8 folder and add your .png game files to /roms/ports/pico-8 folder then start pico-8 from Ports in emulationstation menu
+
+### Quake 1
+Instructions: Add .pak files to /roms/ports/quake/quakepaks then start Quake from Ports in emulationstation menu
+
+### Rick Dangerous
+Instructions: Rick Dangerous files are already included and ready to go.  Just start Rick Dangerous from Ports in emulationstation menu.
