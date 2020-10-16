@@ -137,24 +137,29 @@
       - **Do not delete any of the existing folders in the EASYROMS (roms) folder or any of their existing contents.  There are some dependencies in some of these folders (ex. PSP and NDS) that's needed for those emulators to work correctly.**
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
 
-### ATTENTION CURRENT TheRA 2.4 NTFS v2.3 USERS ###
-You can update your existing distro to TheRA NTFS v3 without having to re-image your SD card.  You're on TheRA 2.4 NTFS v2.3 if you downloaded or updated your current distro on 8/9/2020 or later.  From your rk2020 with TheRA 2.4 NTFS v2.3 distro loaded and connected to your network.  Use your preferred SSH client (EX. putty) and login to your unit (odroid/odroid).  Copy the following command, press enter and follow the instructions as shown on the screen.  Internet connection is required throughout the update process.
+### ATTENTION CURRENT TheRA NTFS v3 USERS ###
+You can update your existing v3 distro to TheRA NTFS v3.1 without having to re-image your SD card.  You're on TheRA NTFS v3 if you downloaded or updated your current distro on 9/7/2020 or later.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on. 
+ Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for this online update to complete successfully. Go to options and select Enable Remote Services.  Use your preferred SSH client (EX. putty) and login to your unit (odroid/odroid).  Copy the following command, press enter and follow the instructions as shown on the screen.  **A reliable iternet connection is required throughout the update process.**
 
-`wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update3/TheraUpdate3.sh -O TheraUpdate3.sh && sudo chmod 777 TheraUpdate3.sh && sudo ./TheraUpdate3.sh`
+`wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update3.1/TheraUpdate3.1.sh -O TheraUpdate3.1.sh && sudo chmod 777 TheraUpdate3.1.sh && sudo ./TheraUpdate3.1.sh`
 
 ### Download Links
-Mega -  \
-Gdrive -  \
-OneDrive - 
+Mega - https://mega.nz/file/zJQz3a6K#PV-h8cReLKEANpcqOCnzVwclBocV9gmj6SmewPHs4W4 \
+Gdrive - https://drive.google.com/file/d/1Mj0G_QZpK2MF3nvIQdQFy2hOxjQJ04jV/view?usp=sharing \
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgIaZAd1-kYLTB8s?e=zsztJI
 
 ### Credits and Thanks
 Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
 RadioMan for testing and feedback\
 IggyV for testing and feedback\
-Tiduscrying for theme, testing and feedback\
+Jetup for bootlogo fix, suggestions, theme update, testing and feedback
+Tiduscrying for themes, testing and feedback\
 plex for testing and feedback\
 WadaKatsu for testing and feedback\
 Rex for testing and feedback
+TadMSTR for testing and feedback
+RayLancer for bootlogo design, testing and feedback
+silt247 for the Cannonball, Cave Story, Doom 1 and Doom 2 ports package
 
 I may have missed others and will update this area as I become aware.
 
