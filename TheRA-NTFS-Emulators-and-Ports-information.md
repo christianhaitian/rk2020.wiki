@@ -1,6 +1,6 @@
 # Important Notes:
 
--  This information is based on TheRA-NTFS v3.1 and RGB10 Edition released on 10/16/2020 or later.
+-  This information is based on TheRA-NTFS v3.1 and RGB10 Edition v2 released on 10/16/2020 or later.
 -  All retroarch emulator cores (ex. Those that start with lr in the front of the emulator names in the list below) have controller configurations setup automatically by Retroarch.  You can hit Select+X, then go to settings, controllers to review and change to your liking.
 -  Rom folders are located in either /roms when accessing the device via network or from the EASYROMS folder in Windows or Linux if accessing the micro SD card in a micro SD card reader directly on a PC.
 -  All bios files go into the bios folder located in the roms (EASYROMS) folder unless specifically stated otherwise in the emulators list below.
