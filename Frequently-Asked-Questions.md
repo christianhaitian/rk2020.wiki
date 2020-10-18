@@ -8,6 +8,9 @@
 6. [Can the mouse pointer that's always visible in the upper right corner of Drastic (NDS Emulator) be removed?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-can-the-mouse-pointer-thats-always-visible-in-the-upper-right-corner-of-drastic-nds-emulator-be-removed)
 7. [How can I check if I've got a fake RK2020 unit or not?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-check-if-ive-got-a-fake-rk2020-unit-or-not)
 8. [My unit doesn't seem to boot from the SD card anymore.  What could be the issue?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-my-unit-doesnt-seem-to-boot-from-the-sd-card-anymore--what-could-be-the-issue)
+9. [How do I change emulator cores in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-change-emulator-cores-in-thera-ntfs)
+10. [How do I scrape roms using screenscraper in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-scrape-roms-using-screenscraper-in-thera-ntfs)
+11. [How can I make text look better in certain games and systems in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-make-text-look-better-in-certain-games-and-systems)
 
 ## Q. How do I SSH into TheRA NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
@@ -88,3 +91,21 @@ This is based on using the TheRA distro.
    * It could be that you're unit's battery is low on charge and you need to charge it.  Make sure you let it completely charge.  
    * It could be that the unit's battery is bad.  The included stock battery is of low quality and doesn't maintain battery life consistently among sold units.  
    * It could be that your unit has suffered a component failure failure.  At this point, you'll need to contact rkconsole.com for the original seller you purchased the unit from for further assistance for a replacement or refund if available.
+
+## Q. How do I change emulator cores in TheRA NTFS?
+### A. Do the following:
+For an entire system library:
+ - Hit the **Start button**, then hit A on **Emulator Settings**. 
+- Select the system you'd like to change the emulator core for then hit A.  
+- For emulator, select either retroarch or retroarch32.  For core, select your preferred core.
+
+Per game:
+- Highlight the game then hit the **Select button** then hit A.  
+- Go to **Edit This Game's Metadata** then go to Emulator and select retroarch or retroarch32 then go to core and select preferred core.  
+- Then save the selection.
+
+## Q. How do i scrape roms using screenscraper in TheRA NTFS?
+### A. You'll need a screenscraper.fr account.  You can register for a free account at https://www.screenscraper.fr/.  Once you've completed that, enter your username and password that you created at the website in the screenscraper es menu then scrape away!  Note that if you pay for extra threads, it will increase the speed of scraping.  This is useful if you have a large rom collection.
+
+## Q. How can I make text look better in certain games and systems?
+### A. Try turning on the RGA Scaling feature.  There is a small difference from Bilinear filtering in that this feature does subpixel scaling instead of just smoothing (may look blurry) as bilinear filtering does.  This feature can be turned on while in game by going to the retroarch menu, then settings, then video, then scrolling down to the RGA Scaling option and hit A to turn it on.  The screen will blank for a few seconds and come back.  See if it improves the picture for you.
