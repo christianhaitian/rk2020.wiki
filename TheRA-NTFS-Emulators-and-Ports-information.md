@@ -383,3 +383,6 @@ Instructions: Add .pak files to /roms/ports/quake/quakepaks then start Quake fro
 
 ### Rick Dangerous
 Instructions: Rick Dangerous files are already included and ready to go.  Just start Rick Dangerous from Ports in emulationstation menu.
+
+### Wolfenstein 3D
+Instructions: Wolfenstein 3D shareware episode 1 is already included and ready to go.  You can add your own registered copy into the /roms/ports/ecwolf folder. 
