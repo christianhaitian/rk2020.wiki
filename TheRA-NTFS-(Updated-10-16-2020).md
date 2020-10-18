@@ -1,6 +1,6 @@
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-# TheRA NTFS (formerly THeRA 2.4 NTFS) custom rom for rk2020 emulation gaming device (Updated to V3 on 9/7/2020)
+# TheRA NTFS (formerly THeRA 2.4 NTFS) custom rom for rk2020 emulation gaming device (Updated to V3.1 on 10/16/2020)
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
