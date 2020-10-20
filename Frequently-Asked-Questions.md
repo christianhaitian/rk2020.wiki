@@ -11,6 +11,7 @@
 9. [How do I change emulator cores in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-change-emulator-cores-in-thera-ntfs)
 10. [How do I scrape roms using screenscraper in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-scrape-roms-using-screenscraper-in-thera-ntfs)
 11. [How can I make text look better in certain games and systems in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-make-text-look-better-in-certain-games-and-systems)
+12. [How can I access a terminal physically on TheRA-NTFS](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-access-a-terminal-physically-on-thera-ntfs)
 
 ## Q. How do I SSH into TheRA NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
@@ -109,3 +110,12 @@ Per game:
 
 ## Q. How can I make text look better in certain games and systems?
 ### A. Try turning on the RGA Scaling feature.  There is a small difference from Bilinear filtering in that this feature does subpixel scaling instead of just smoothing (may look blurry) as bilinear filtering does.  This feature can be turned on while in game by going to the retroarch menu, then settings, then video, then scrolling down to the RGA Scaling option and hit A to turn it on.  The screen will blank for a few seconds and come back.  See if it improves the picture for you.
+
+## Q. How do I SSH into TheRA NTFS?
+### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
+- Go to the **Odroid Options** menu and select **WIFI**.  
+- Then hit the **R1** button to go to the **+** sign and click the A button to add your wifi details.  
+- Once completed, you can then check **NETWORK INFO** for the assigned IP to your device.  
+  -  _Be aware that the assigned IP address will show a slash then a number (most likely a 24).  That just represents the network block size, not the ssh port number._  The default ssh port number is 22.  
+- Be sure to select **Enable Remote Services** so that SSH is enabled before attempting to connect.  
+- User and Password credentials are odroid/odroid.
