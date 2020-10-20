@@ -11,7 +11,7 @@
 9. [How do I change emulator cores in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-change-emulator-cores-in-thera-ntfs)
 10. [How do I scrape roms using screenscraper in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-scrape-roms-using-screenscraper-in-thera-ntfs)
 11. [How can I make text look better in certain games and systems in TheRA NTFS?](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-make-text-look-better-in-certain-games-and-systems)
-12. [How can I access a terminal physically on TheRA-NTFS](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-do-i-ssh-into-thera-ntfs-1)
+12. [How can I access a terminal physically on TheRA-NTFS](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#q-how-can-i-access-a-terminal-physically-on-thera-ntfs)
 
 ## Q. How do I SSH into TheRA NTFS?
 ### A. You must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  You then will need to do the following:
