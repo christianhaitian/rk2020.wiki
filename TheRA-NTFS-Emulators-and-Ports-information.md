@@ -230,13 +230,13 @@ Extensions: exe .EXE .com .COM .bat .BAT .conf .CONF .cue .CUE .iso .ISO \
 Bios: None
 
 ### PC Engine/TurboGraphx-16
-Emulator: lr-mednafen-pce-fast(aka lr-beetle-pce-fast) \
+Emulator: (**lr-mednafen-pce-fast**) lr-mednafen-pce lr-mednafen-supergrafx \
 Rom Folder: pcengine or turbographx \
 Extensions: .pce .PCE .chd .CHD .zip .ZIP \
 Bios: None
 
 ### PC Engine CD/TurboGraphx CD
-Emulator: lr-mednafen-pce-fast(aka lr-beetle-pce-fast) \
+Emulator: (**lr-mednafen-pce-fast**) lr-mednafen-pce lr-mednafen-supergrafx \
 Rom Folder: pcenginecd or turbografxcd \
 Extensions: .pce .PCE .ccd .CCD .iso .ISO .img .IMG .chd .CHD .zip .ZIP .cue .CUE \
 Bios: syscard3.pce
@@ -296,7 +296,7 @@ Extensions: .dx1 .DX1 .zip .ZIP .2d .2D .2hd .2HD .tfd .TFD .d88 .D88 .88d .88D 
 Bios: IPLROM.X1, IPLROM.X1T (*need to be placed in a folder named xmil within the bios folder*)
 
 ### SuFami Turbo
-Emulator: lr-snes9x2010 \
+Emulator: (**lr-snes9x2010**) lr-snes9x lr-snes9x2002 lr-snes9x2005 \
 Rom Folder: sufami \
 Extensions: .smc .SMC .zip .ZIP .7z .7Z \
 Bios: None
@@ -314,7 +314,7 @@ Extensions: .pce .PCE .sgx .SGX .cue .CUE .ccd .CCD .chd .CHD .zip .ZIP .7z .7Z 
 Bios: syscard3.pce
 
 ### Super Nintendo Entertainment System (SNES)/Super Famicom (SFC)
-Emulator: lr-snes9x \
+Emulator: (**lr-snes9x**) lr-snes9x2010 lr-snes9x2002 lr-snes9x2005 \
 Rom Folder: snes or sfc \
 Extensions: .sfc .SFC .smc .SMC .zip .ZIP .7z .7Z \
 Bios: None
