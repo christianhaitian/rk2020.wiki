@@ -31,7 +31,7 @@
 ## Q. What are the global event keys and emulator event keys in TheRA NTFS?
 ### A. ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)  
 
-For Drastic (NDS emulator)
+**For Drastic (NDS emulator)**
 
 - L2: screen swap between upper and lower DS screens
 - R2: stylus tap
@@ -40,7 +40,7 @@ For Drastic (NDS emulator)
 
 To exit the emulator, do so through the Drastic menu.
 
-For Pico-8
+**For Pico-8**
 
 To exit the system, hit the Start button then Option then select Shutdown.
 
@@ -49,6 +49,14 @@ For PPSSPP (PSP emulator)
 - R2: PPSSPP Menu
 
 To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA NTFS v2.3, you can also hit Select and Start together to exit the emulator as well.
+
+**For Mupen64plus standalone emulator**
+
+![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_mupen64plus_standalone_keys.jpg?raw=true)  
+
+- Select+Start: Exit Emulator
+- Select+R1: Save State
+- Select+L1: Load State
 
 ## Q. I can't seem to insert coins in some MAME and CPS games.  How do I fix this?
 ### A. For some reason, select for credit doesn’t work for some games in MAME and CPS.  If you change the coin button to something else like R2 or L2, it works.  Below are the instructions you can follow to do this:
