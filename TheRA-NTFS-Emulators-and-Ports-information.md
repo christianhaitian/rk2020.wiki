@@ -197,7 +197,8 @@ Bios: None
 Emulator: (**lr-parallel-n64**) lr-mupen64plus_next lr-glupen64 mupen64plus(standalone) \
 Rom Folder: n64 \
 Extensions: .z64 .Z64 .n64 .N64 .v64 .V64 \
-Bios: None
+Bios: None \
+Note: mupen64plus(standalone) will most likely have the best performance but is the least user friendly emulator as the keys are not configurable.  See the FAQ section for the [RGB10](https://github.com/christianhaitian/rgb10/wiki/Frequently-Asked-Questions#a-) or the [RK2020](https://github.com/christianhaitian/rk2020/wiki/Frequently-Asked-Questions#a-) for the default key configuration for the standalone emulator.
 
 ### Nintendo 64DD
 Emulator: lr-parallel-n64 \
