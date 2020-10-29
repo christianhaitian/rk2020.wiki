@@ -218,17 +218,17 @@ Rom Folder: nes or famicom \
 Extensions: .nes .NES .zip .ZIP \
 Bios: None
 
-### PC98
-Emulator: lr-nekop2 \
-Rom Folder: pc98 \
-Extensions: .d88 .D88 .hdi .HDI .zip .ZIP \
-Bios: See this link for more details.  https://docs.libretro.com/library/neko_project_ii_kai/#bios
-
 ### Odyssey2
 Emulator: lr-o2em \
 Rom Folder: odyssey2 \
 Extensions: .bin .BIN \
 Bios: o2rom.bin
+
+### PC98
+Emulator: lr-nekop2 \
+Rom Folder: pc98 \
+Extensions: .d88 .D88 .hdi .HDI .zip .ZIP \
+Bios: See this link for more details.  https://docs.libretro.com/library/neko_project_ii_kai/#bios
 
 ### PC
 Emulator: lr-dosbox \
