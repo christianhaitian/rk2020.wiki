@@ -172,7 +172,7 @@ You can update your existing v3.1 distro to TheRA NTFS v3.1 without having to re
 ### Download Links
 Mega - (Coming Soon) \
 Gdrive - https://drive.google.com/file/d/1MhThvE9JXkQ7zq13jndaYKFxtnnElAic/view?usp=sharing \
-OneDrive - (Coming Soon)
+OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgVISfxGbe0xVZVi?e=33dC23
 
 ### Credits and Thanks
 Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
