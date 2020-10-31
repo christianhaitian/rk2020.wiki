@@ -1,14 +1,14 @@
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
-# TheRA NTFS (formerly THeRA 2.4 NTFS) custom rom for rk2020 emulation gaming device (Updated to V3.1 on 10/16/2020)
+# TheRA NTFS custom rom for rk2020 emulation gaming device (Updated to V3.2 on 10/31/2020)
 
 # Disclaimer:
 **Although this image is based off the work of slaminger and his team, IT IS NOT SUPPORTED BY SLAMINGER OR HIS TEAM.  Do not seek assistance from slaminger as he will not and CAN NOT ASSIST you with this image as the rk2020 is not supported and this image has been customized enough that he CAN NOT ASSIST you with this image.  If you need assistance, get a Odroid Go Advance instead.  Your best possible avenue for support is on the Retro Game Handhelds discord server on the rk2020 channel.  My support for this image will be minimal as well.  I make no guarantee on support or capabilities of this image.  Use at your own risk!**
 
 # Updates, Changes, and Tweaks to the image include the following:
--  The roms folder is on a separate NTFS partition for easy management of roms and bios files from a Windows 10 computer without needing a separate program.  Just pop the micro SD card into a card reader and look for the drive letter named EASYROMS and start loading and managing your roms and bios files there.
+-  The roms folder is on a separate NTFS (Now exfat as of 10/31/2020) partition for easy management of roms and bios files from a Windows 10 computer without needing a separate program.  Just pop the micro SD card into a card reader and look for the drive letter named EASYROMS and start loading and managing your roms and bios files there.
     - If you don't see a drive letter named EASYROMS when you plug the SD card into a card reader, it's most likely that Windows did not automatically assign a drive letter to that partition on your SD card.  This can be resolved by going to disk management (type disk management in the search bar in Windows 10 and select the first control panel app that comes up at the top as the best match), then going to the SD card with the EASYROMS partition label, then assign a drive letter to the EASYROMS partition by right clicking on the EASYROMS partition and selecting Assign Drive Letter or Change Driver letter and Path, then follow the directions from there.  Once completed, the drive should show up under My Computer.  You typically only need to ever do this once on the Windows machine.
--  Auto expansion of the NTFS partition to fill the rest of the micro SD card.  A 16GB micro SD card or larger is highly recommended for best experience.
+-  Auto expansion of the NTFS((Now exfat as of 10/31/2020)) partition to fill the rest of the micro SD card.  A 16GB micro SD card or larger is highly recommended for best experience.
 -  Updated the global hotkey to the start button instead of L2.
 -  Remote access services (SSH and Samba) are disabled by default for security.  They can be enabled by going to **Odroid options** and selecting **Enable Remote Services** from the Emulationstation menu.
 -  Stability tweak for RTL8812/RTL8811 wireless chipsets.  (Disabled USB and wireless chip power saving in the 8812 driver which causes wifi drops on this chip.  From my personal testing and use, SSH sessions are much more stable now.)
@@ -99,10 +99,20 @@
 - Fixed Atari800/Atari5200 bios location
 - Fixed ntfsresize commandline switch which could cause occassional hangup during initial ntfs partition expansion.
 - Fixed some retroarch32 default keymap issues.
+## V3.2 Update (10/31/2020)
+- **Major News**:  In preparation and as a test for transitioning to ArkOS, this last image of TheRA-NTFS is now using exfat for the EASYROMS partition.
+- Libretro Atari800 workaround for 800, 5200, and XEGS emulation to allow booting of games without changing bios settings in retroarch options menu.
+- Wolfenstein 3D port has been added.
+- You can now quit EmulationStation.  This could be handy if you want to access a terminal via keyboard by doing alt-f2 or alt-f3 for testing or debugging purposes.
+- An issue with flycast 64bit being able to save to the default configuration file has been fixed.
+- You now have the option to select retroarch for playing PSP games.
+- You now have the option to select Mednafen_PCE or Mednafen_Supergrafx retroarch core for PCE/TG-16 games.
+- Updated Emulationstation with power icon added when plugged to charger.
+- Added support for standalone N64 emulator.
 
 # Instructions for loading:
 
-**DO NOT MANUALLY EXPAND THE EASYROM NTFS PARTITION AS THIS WILL BE DONE AT FIRST BOOT OF THIS IMAGE.  Manually expanding the NTFS partition prior to the first boot of this distro will cause the distro to hang and not complete the boot up process.  If the partition expansion fails for some reason, you can use tools such as Gparted for linux or Minitool Partition Wizard for Windows to expand the NTFS partition.**
+**DO NOT MANUALLY EXPAND THE EASYROM PARTITION AS THIS WILL BE DONE AT FIRST BOOT OF THIS IMAGE.  Manually expanding the partition prior to the first boot of this distro will cause the distro to hang and not complete the boot up process.  If the partition expansion fails for some reason, you can use tools such as Gparted for linux or Minitool Partition Wizard for Windows to expand the partition.**
 
 **This image requires a minimum of an 8GB micro SD card.  A 16GB micro SD card or bigger is highly recommended for the best experience!  Do not use low quality or no name brand SD cards.  Those will most likely fail quickly, cause inconsistent emulation performance, or fail in booting up.**  
 
@@ -116,9 +126,27 @@
    -  Use a program such as USB Image Tool by Alexander Beug (https://www.alexpage.de/usb-image-tool/download/) (Recommended) or Win32DiskImager (Works Fine) (https://sourceforge.net/projects/win32diskimager/) to flash to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
         - **DO NOT USE BALENA ETCHER WITH THIS IMAGE.**  There has been reports of various strange issues and inconsistent performance using Etcher for this image.
    -  Insert into rk2020 and power on the device.
-   -  Device will reboot twice as it expands the NTFS partition to fill the rest of the micro SD card.
+   -  Device will reboot twice as it expands and converts the NTFS partition to exfat to fill the rest of the micro SD card.
    -  Device is ready once the Emulationstation menu is displayed.
-   -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
+   -  Add the roms to their respective folders in the respective folders on the EASYROMS exfat partition.
+      - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
+      - **Do not delete any of the existing folders in the EASYROMS (roms) folder or any of their existing contents.  There are some dependencies in some of these folders (ex. PSP and NDS) that's needed for those emulators to work correctly.**
+   -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
+   -  (**Tip**) There are additional updates that are made available from time to time.  You can apply them by going to the options menu and clicking on Update.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for these online updates to complete successfully when available.
+
+-  Mac OS X users (Instructions are untested):
+   -  Download and install the [ApplePi-Baker](http://www.tweaking4all.com/hardware/raspberry-pi/macosx-apple-pi-baker/) application if you don't have it already.
+   -  Download the compressed .7z image from from one of the links at bottom of this page.         
+   -  Extract the image file from the downloaded .7z file with [The Unarchiver](http://unarchiver.c3.cx/) or [Keka](http://www.kekaosx.com/en/) or tool that can uncompress .7z files.
+   -  Insert the SD card into your SD card reader.
+   -  Run ApplePi-Baker
+   -  Click on the Select Disk(s) test or the hard drive icon and select your SD card.
+   -  Click on the Restore.
+   -  When the restore task has been completed, safely eject the SD card.
+   -  Insert into rk2020 and power on the device.
+   -  Device will reboot twice as it expands the NTFS partition and converts it to exfat to fill the rest of the micro SD card.
+   -  Device is ready once the Emulationstation menu is displayed.
+   -  Add the roms to their respective folders in the respective folders on the EASYROMS exfat partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
       - **Do not delete any of the existing folders in the EASYROMS (roms) folder or any of their existing contents.  There are some dependencies in some of these folders (ex. PSP and NDS) that's needed for those emulators to work correctly.**
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
@@ -130,7 +158,7 @@
    -  For those with Ubuntu based systems, you can use the Disks app to image to a 8GB micro SD card or larger.  (16GB micro SD card or bigger highly recommended!)
        - If you're using some other flavor of Ubuntu like Xubuntu that doesn't have Disks installed by default, you can install the disks app by typing sudo apt install gnome-disks from terminal.
    -  Insert into rk2020 and power on the device.
-   -  Device will reboot twice as it expands the NTFS partition to fill the rest of the micro SD card.
+   -  Device will reboot twice as it expands the NTFS partition and converts it to exfat to fill the rest of the micro SD card.
    -  Device is ready once the Emulationstation menu is displayed.
    -  Add the roms to their respective folders in the respective folders on the EASYROMS NTFS partition.
       - This can be accomplished by either using either network connectivity (samba share or ftp) or by shutting down the device (start + power) then inserting the SD card into the computer.
@@ -138,16 +166,16 @@
    -  Insert the SD card back into rk2020 and power it on if you removed it to load your roms or reboot you device and enjoy!
    -  (**Tip**) There are additional updates that are made available from time to time.  You can apply them by going to the options menu and clicking on Update.  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for these online updates to complete successfully when available.
 
-### ATTENTION CURRENT TheRA NTFS v3 USERS ###
-You can update your existing v3 distro to TheRA NTFS v3.1 without having to re-image your SD card.  You're on TheRA NTFS v3 if you downloaded or updated your current distro on 9/7/2020 or later.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on. 
+### ATTENTION CURRENT TheRA NTFS v3.1 USERS ###
+You can update your existing v3.1 distro to TheRA NTFS v3.1 without having to re-image your SD card.  You're on TheRA NTFS v3.1 if you downloaded or updated your current distro on 10/16/2020 or later.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on. 
  Make sure you're wifi adapter is plugged in and connected to your wireless network.  You must have a reliable internet connection for this online update to complete successfully. Go to options and select Enable Remote Services.  Use your preferred SSH client (EX. putty) and login to your unit (odroid/odroid).  Copy the following command, press enter and follow the instructions as shown on the screen.  **A reliable iternet connection is required throughout the update process.**
 
 `wget https://github.com/christianhaitian/rk2020/raw/master/ForThera/Update3.1/TheraUpdate3.1.sh -O TheraUpdate3.1.sh && sudo chmod 777 TheraUpdate3.1.sh && sudo ./TheraUpdate3.1.sh`
 
 ### Download Links
-Mega - https://mega.nz/file/zJQz3a6K#PV-h8cReLKEANpcqOCnzVwclBocV9gmj6SmewPHs4W4 \
-Gdrive - https://drive.google.com/file/d/1Mj0G_QZpK2MF3nvIQdQFy2hOxjQJ04jV/view?usp=sharing \
-OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgIaZAd1-kYLTB8s?e=zsztJI
+Mega - (Coming Soon) \
+Gdrive - https://drive.google.com/file/d/1MhThvE9JXkQ7zq13jndaYKFxtnnElAic/view?usp=sharing \
+OneDrive - (Coming Soon)
 
 ### Credits and Thanks
 Slaminger for the TheRA OS (**Do not ask him for support as he is not available to support this mod for the rk2020.**) \
