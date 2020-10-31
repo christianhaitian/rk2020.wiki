@@ -57,6 +57,7 @@ To exit the emulator, do so through the PPSSPP menu.  Starting with TheRA NTFS v
 - Select+Start: Exit Emulator
 - Select+R1: Save State
 - Select+L1: Load State
+- Select+A: Pause/Unpause Emulator
 
 ## Q. I can't seem to insert coins in some MAME and CPS games.  How do I fix this?
 ### A. For some reason, select for credit doesn’t work for some games in MAME and CPS.  If you change the coin button to something else like R2 or L2, it works.  Below are the instructions you can follow to do this:
