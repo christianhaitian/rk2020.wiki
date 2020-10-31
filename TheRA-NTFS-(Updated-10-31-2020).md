@@ -170,7 +170,7 @@
 You can update your existing v3.1 distro to TheRA NTFS v3.1 without having to re-image your SD card.  You're on TheRA NTFS v3.1 if you downloaded or updated your current distro on 10/16/2020 or later.  JUST BE AWARE THAT YOUR EASYROMS PARTITION WILL REMAIN NTFS IF YOU UPDATE USING THIS METHOD.  First, make sure you've backed up your existing SD card using a program like [USB IT](https://www.alexpage.de/usb-image-tool/) by Alex Beug or simply backup your EASYROMs folder.  Then put your sd card back into your unit, turn it on.  Make sure you're wifi adapter is plugged in and connected to your wireless network. You must have a reliable internet connection for this online update to complete successfully. Go to the Options menu, scroll to the bottom and select Update. Follow the directions as shown on the screen.
 
 ### Download Links
-Mega - (Coming Soon) \
+Mega - https://mega.nz/file/HdpHGCoa#e4PbHm10j6NVgcdGS577BZ2MqvyokAxOxPQA41zPCdE \
 Gdrive - https://drive.google.com/file/d/1MhThvE9JXkQ7zq13jndaYKFxtnnElAic/view?usp=sharing \
 OneDrive - https://1drv.ms/u/s!AmavN31ScHcitgVISfxGbe0xVZVi?e=33dC23
 
