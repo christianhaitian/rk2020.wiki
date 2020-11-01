@@ -265,6 +265,7 @@ Emulator: (**ppsspp standalone**) lr-ppsspp \
 Rom Folder: psp \
 Extensions: .iso .ISO .cso .CSO .pbp .PBP \
 Bios: None
+Note: For lr-ppsspp, to correct some ui issues, you'll need to install the contents of this [assets](https://github.com/christianhaitian/rk2020/raw/master/ForThera/assets.7z) 7z compressed file to /roms/bios/PPSSPP folder.
 
 ### Playstation Portable (PSP) Minis
 Emulator: (**ppsspp standalone**) lr-ppsspp \
