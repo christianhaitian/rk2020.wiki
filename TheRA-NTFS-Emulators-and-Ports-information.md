@@ -34,8 +34,7 @@ Bios: None
 Emulator: lr-atari800 \
 Rom Folder: atari800 or atari5200 or atarixegs \
 Extensions: .a52 .A52 .atr .bin .BIN .rom .ROM .xex .XEX .zip .ZIP  \
-Bios: ATARIXL.ROM and ATARIBAS.ROM and ATARIOSA.ROM and ATARIOSB.ROM and 5200.rom \
-**Note:** ~~Since these three systems use the same emulator core, when trying to launch a game, you'll have to go into the retroarch menu then options, and set the system Atari System mode to 400/800, 5200 or 130XE.  Little annoying if you want to go back and forth between these three systems constantly but it's how the emulator is designed.~~  This has been addressed with an available update on 10/17/2020.  You can install it by running UPDATE from the options menu in TheRA-NTFS.
+Bios: ATARIXL.ROM and ATARIBAS.ROM and ATARIOSA.ROM and ATARIOSB.ROM and 5200.rom
 
 ### Atari 7800
 Emulator: lr-prosystem \
