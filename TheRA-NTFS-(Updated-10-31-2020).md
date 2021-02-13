@@ -1,3 +1,5 @@
+# This distribution is now deprecated as it's been replaced by ArkOS.  Go [here](https://github.com/christianhaitian/arkos/wiki) for more information
+
 ![](https://github.com/christianhaitian/rk2020/blob/master/rk2020_hotkeys.png?raw=true)
 
 # TheRA NTFS custom rom for rk2020 emulation gaming device (Updated to V3.2 on 10/31/2020)
